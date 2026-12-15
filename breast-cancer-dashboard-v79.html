@@ -11,7 +11,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NCCN v10.2026 × 台灣健保乳癌治療儀表板｜V79・112年癌登更新版｜給付暫估</title>
+<title>NCCN v10.2026 × 台灣健保乳癌治療儀表板｜V79・112年癌登更新版｜第九節複核</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
 <script>if(!window.Chart){document.write('<script src="https://unpkg.com/chart.js@4.4.7/dist/chart.umd.min.js"><\\/script>');}</script>
@@ -3871,7 +3871,7 @@ if(new URLSearchParams(location.search).get('compact')==='1'){
         </div>
       </div>
       <div class="counting-guide-note compact-explanation bg-amber-50 border border-amber-200 text-amber-900 rounded-lg p-3">
-        <strong>重要註記：</strong>目前 88 筆為本專案的 scenario-level 資料庫，不是 NCCN 官方固定總數；本版暫估 15 筆完全給付、35 筆部分給付、38 筆尚未給付；沿用V78既有給付分類並納入已核實115/12/1修訂，其他項目待最新全文複核。59 種則是 NCCN v10.2026 獨立活性成分去重主檔，與 88 情境為不同統計母體。
+        <strong>重要註記：</strong>目前 88 筆為本專案的 scenario-level 資料庫，不是 NCCN 官方固定總數；本版依115.11.23第九節（含115/12/1生效條文）重新比對：13 筆完全給付、35 筆部分給付、40 筆尚未給付；其中8筆涉及第五節或一般品項，沿用既有分類、仍待最新品項交叉驗證，統計為目前分類結果。59 種則是 NCCN v10.2026 獨立活性成分去重主檔，與 88 情境為不同統計母體。
       </div>
     </div>
     <div id="nhiKpiGrid" data-treatment-view="scenario" class="nhi-kpi-grid" data-tab-page="guidelines">
@@ -3998,7 +3998,7 @@ if(new URLSearchParams(location.search).get('compact')==='1'){
         </h4>
         <div id="activeIngredientsExplanation" class="text-[11px] text-slate-600 leading-relaxed space-y-2 mt-2">
           <p><strong>統計單位：</strong>本清單的 <strong>59 種</strong>是依 NCCN Breast Cancer v10.2026 治療建議所涉及的<strong>獨立活性成分去重後之藥物工具數</strong>，不是 59 個治療情境。同一成分即使出現在不同分期、不同線位、不同 Biomarker 或不同合併方案，於此處仍只計 1 種。請與本專案 <strong>88 筆臨床決策情境</strong>分開判讀：88 筆為情境層級，59 種為藥物／成分層級。第五步交叉核對顯示 51/59 可直接映射至情境母表，另 8/59 未以獨立情境名稱明列。</p>
-          <p><strong>資料版本：</strong>NCCN Breast Cancer v10.2026；健保暫估（既有分類沿用、115/12/1修訂已核對）；TFDA舊資料2026-09-11，新增適應症待查。</p>
+          <p><strong>資料版本：</strong>NCCN Breast Cancer v10.2026；健保第九節115.11.23（含115/12/1生效條文）；8筆第五節／一般品項仍待交叉驗證；TFDA舊資料2026-09-11，新增適應症待查。</p>
         </div>
         <details class="policy-usage-note">
           <summary>資料判讀與使用說明</summary>
@@ -4663,7 +4663,7 @@ if(new URLSearchParams(location.search).get('compact')==='1'){
     <div class="policy-usage-body">
       <div><strong>藥證、適應症與健保為不同判讀層級。</strong> 查得台灣藥證代表成分／產品層級存在有效藥證，不代表所有 NCCN 所列乳癌治療情境均屬台灣核准適應症。</div>
       <div><strong>健保給付以特定臨床情境判讀。</strong> 同一藥物可能因分型、Biomarker、治療線別或合併方案不同，而有完全給付、部分給付或尚未給付等不同結果。</div>
-      <div><strong>NCCN 與台灣制度資訊分開呈現。</strong> NCCN Evidence（Category 1／2A／2B）與 Preference（Preferred／Other Recommended／Useful in Certain Circumstances）分開呈現；台灣藥證與健保狀態依國內公開資料另行查核。資料版本：NCCN v10.2026；給付為暫估，最新全文及TFDA尚待完整核對。</div><div><strong>2026-09-11逐筆稽核：</strong>88筆為本專案建立之臨床決策情境，不是NCCN官方固定總數；健保分類以完整regimen／臨床情境判讀，藥物成分層級另行統計，不互相代替。</div>
+      <div><strong>NCCN 與台灣制度資訊分開呈現。</strong> NCCN Evidence（Category 1／2A／2B）與 Preference（Preferred／Other Recommended／Useful in Certain Circumstances）分開呈現；台灣藥證與健保狀態依國內公開資料另行查核。資料版本：NCCN v10.2026；健保第九節已比對115.11.23版本；8筆非第九節情境及TFDA仍待完整交叉驗證。</div><div><strong>情境統計口徑：</strong>88筆為本專案建立之臨床決策情境，不是NCCN官方固定總數；健保分類以完整regimen／臨床情境判讀，藥物成分層級另行統計，不互相代替。</div>
     </div>
   </details>
 
@@ -4696,7 +4696,7 @@ if(new URLSearchParams(location.search).get('compact')==='1'){
     <p class="footer-title font-bold text-slate-700">研究限制與政策免責聲明</p>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-6 leading-relaxed">
       <div class="space-y-2">
-        <p>1. 本資料庫條目擷取自 <strong>NCCN 乳癌臨床實務指引 Clinical Practice Guidelines (Breast Cancer, v10.2026)</strong> 及健保署《藥物給付項目及支付標準》第九節（查核至 2026-09-11 可得之現行公告版本）。</p>
+        <p>1. 本資料庫條目擷取自 <strong>NCCN 乳癌臨床實務指引 Clinical Practice Guidelines (Breast Cancer, v10.2026)</strong> 及健保署《藥物給付項目及支付標準》第九節（115.11.23更新版本，含115/12/1生效條文）。</p>
         <p>2. 「台灣藥證 / 情境仿單」欄位以 TFDA 公開資料查核：先判斷成分／產品是否已有未註銷台灣藥證，再獨立註記該 NCCN 特定情境是否可直接視為台灣仿單適應症。美國 FDA 首次核准年份僅保留為次要歷史資訊，不作為台灣藥證判定。</p>
         <p>3. 「部分給付符合情境」採臨床情境層級審慎對位原則，客觀呈現健保給付精準化路徑上的優化方向，<strong>包含療程數限制情境</strong>。</p>
       </div>
@@ -4706,7 +4706,7 @@ if(new URLSearchParams(location.search).get('compact')==='1'){
       </div>
     </div>
     <div class="border-t border-slate-800 pt-4 text-center text-slate-500 font-mono text-[10px]">
-      NCCN 乳癌臨床實務指引 v10.2026 × 全民健康保險乳癌給付比對儀表板 • © 2026 [V79｜2026-12-15 給付暫估版－情境層／成分層分流]
+      NCCN 乳癌臨床實務指引 v10.2026 × 全民健康保險乳癌給付比對儀表板 • © 2026 [V79｜2026-12-15 第九節複核版－情境層／成分層分流]
     </div>
   </div>
 </footer>
@@ -4759,13 +4759,13 @@ var D=[
     "gap": "已給付",
     "nhiCond": "轉移一線可給付；早期需為停經後、HR+術後輔助，且有療程/併用限制。",
     "nhiP": "9.1.3 Letrozole",
-    "gapNote": "轉移一線可給付；早期需為停經後、HR+術後輔助，且有療程/併用限制。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "轉移一線可給付；早期需為停經後、HR+術後輔助，且有療程/併用限制。",
     "fda": 1997,
     "nhiDate": "90/10/01",
     "sid": "SCN-001",
     "pref": "",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Letrozole — 轉移一線",
@@ -4780,13 +4780,13 @@ var D=[
     "gap": "已給付",
     "nhiCond": "轉移一線可給付；早期需為停經後、HR+術後輔助，且有療程/併用限制。",
     "nhiP": "9.1.3 Letrozole",
-    "gapNote": "轉移一線可給付；早期需為停經後、HR+術後輔助，且有療程/併用限制。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "轉移一線可給付；早期需為停經後、HR+術後輔助，且有療程/併用限制。",
     "fda": 1997,
     "nhiDate": "90/10/01",
     "sid": "SCN-002",
     "pref": "Other recommended",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Anastrozole — 早期輔助",
@@ -4801,13 +4801,13 @@ var D=[
     "gap": "部分給付",
     "nhiCond": "轉移一線可給付；早期僅限ER+且屬血栓栓塞/子宮內膜異常增生高風險、無法使用tamoxifen者。",
     "nhiP": "9.1.2 Anastrozole",
-    "gapNote": "轉移一線可給付；早期僅限ER+且屬血栓栓塞/子宮內膜異常增生高風險、無法使用tamoxifen者。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "轉移一線可給付；早期僅限ER+且屬血栓栓塞/子宮內膜異常增生高風險、無法使用tamoxifen者。",
     "fda": 1995,
     "nhiDate": "92/03/01",
     "sid": "SCN-003",
     "pref": "",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Anastrozole — 轉移一線",
@@ -4822,13 +4822,13 @@ var D=[
     "gap": "已給付",
     "nhiCond": "轉移一線可給付；早期僅限ER+且屬血栓栓塞/子宮內膜異常增生高風險、無法使用tamoxifen者。",
     "nhiP": "9.1.2 Anastrozole",
-    "gapNote": "轉移一線可給付；早期僅限ER+且屬血栓栓塞/子宮內膜異常增生高風險、無法使用tamoxifen者。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "轉移一線可給付；早期僅限ER+且屬血栓栓塞/子宮內膜異常增生高風險、無法使用tamoxifen者。",
     "fda": 1995,
     "nhiDate": "92/03/01",
     "sid": "SCN-004",
     "pref": "Other recommended",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Exemestane — 早期輔助",
@@ -4840,16 +4840,16 @@ var D=[
     "cat": "Category 1",
     "ctx": "停經後早期乳癌接受Tamoxifen兩年後之接替輔助用藥",
     "nccnP": "p68",
-    "gap": "已給付",
-    "nhiCond": "轉移須tamoxifen治療無效；早期須先使用tamoxifen至少2年之高風險停經婦女，最多3年。",
-    "nhiP": "9.1.1 Exemestane",
-    "gapNote": "轉移須tamoxifen治療無效；早期須先使用tamoxifen至少2年之高風險停經婦女，最多3年。（V78給付判定延用；待最新全文複核）",
+    "gap": "部分給付",
+    "nhiCond": "限高風險停經後ER陽性早期侵犯性乳癌，先用tamoxifen至少2年，接替最多3年；並非所有接替情境均涵蓋。",
+    "nhiP": "9.1.1(2)",
+    "gapNote": "限高風險停經後ER陽性早期侵犯性乳癌，先用tamoxifen至少2年，接替最多3年；並非所有接替情境均涵蓋。",
     "fda": 1999,
     "nhiDate": "105/08/01",
     "sid": "SCN-005",
     "pref": "",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Exemestane — 轉移二線",
@@ -4864,13 +4864,13 @@ var D=[
     "gap": "已給付",
     "nhiCond": "轉移須tamoxifen治療無效；早期須先使用tamoxifen至少2年之高風險停經婦女，最多3年。",
     "nhiP": "9.1.1 Exemestane",
-    "gapNote": "轉移須tamoxifen治療無效；早期須先使用tamoxifen至少2年之高風險停經婦女，最多3年。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "轉移須tamoxifen治療無效；早期須先使用tamoxifen至少2年之高風險停經婦女，最多3年。",
     "fda": 1999,
     "nhiDate": "88/11/01",
     "sid": "SCN-006",
     "pref": "Other recommended",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Tamoxifen — 早期輔助（不含獨立OFS情境）",
@@ -4885,13 +4885,13 @@ var D=[
     "gap": "已給付",
     "nhiCond": "Nolvadex等tamoxifen品項持續健保收載；許可適應症包括轉移性乳癌與乳癌術後輔助療法。",
     "nhiP": "健保藥品品項收載（Tamoxifen 10mg）",
-    "gapNote": "Nolvadex等tamoxifen品項持續健保收載；許可適應症包括轉移性乳癌與乳癌術後輔助療法。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "Nolvadex等tamoxifen品項持續健保收載；許可適應症包括轉移性乳癌與乳癌術後輔助療法。（非第9節直接規範，現行品項待完整交叉驗證）",
     "fda": 1977,
     "nhiDate": "—",
     "sid": "SCN-007",
     "pref": "",
     "nhiUrl": "https://www.nhi.gov.tw/ch/dl-96900-8beda5e00d27472f9f6a1cdefa6c050e-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "沿用既有分類；第5節／一般品項仍需最新品項交叉驗證"
   },
   {
     "n": "Tamoxifen — 轉移性",
@@ -4906,13 +4906,13 @@ var D=[
     "gap": "已給付",
     "nhiCond": "Nolvadex等tamoxifen品項持續健保收載；許可適應症包括轉移性乳癌與乳癌術後輔助療法。",
     "nhiP": "健保藥品品項收載（Tamoxifen 10mg）",
-    "gapNote": "Nolvadex等tamoxifen品項持續健保收載；許可適應症包括轉移性乳癌與乳癌術後輔助療法。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "Nolvadex等tamoxifen品項持續健保收載；許可適應症包括轉移性乳癌與乳癌術後輔助療法。（非第9節直接規範，現行品項待完整交叉驗證）",
     "fda": 1977,
     "nhiDate": "—",
     "sid": "SCN-008",
     "pref": "Other recommended",
     "nhiUrl": "https://www.nhi.gov.tw/ch/dl-96900-8beda5e00d27472f9f6a1cdefa6c050e-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "沿用既有分類；第5節／一般品項仍需最新品項交叉驗證"
   },
   {
     "n": "OFS + 內分泌治療 — 停經前 HR+ 早期",
@@ -4927,13 +4927,13 @@ var D=[
     "gap": "部分給付",
     "nhiCond": "早期須停經前、與tamoxifen合併、ER/PR強陽性、HER2陰性、淋巴結≤3、無法接受化療、事前審查；因此僅部分涵蓋廣義OFS情境。",
     "nhiP": "5.5.1 Gn-RH analogue",
-    "gapNote": "早期須停經前、與tamoxifen合併、ER/PR強陽性、HER2陰性、淋巴結≤3、無法接受化療、事前審查；因此僅部分涵蓋廣義OFS情境。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "早期須停經前、與tamoxifen合併、ER/PR強陽性、HER2陰性、淋巴結≤3、無法接受化療、事前審查；因此僅部分涵蓋廣義OFS情境。（非第9節直接規範，現行品項待完整交叉驗證）",
     "fda": 1989,
     "nhiDate": "—",
     "sid": "SCN-009",
     "pref": "",
     "nhiUrl": "https://www.nhi.gov.tw/ch/dl-42511-66ac909b574f4f5c9c1c96042873cab4-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "沿用既有分類；第5節／一般品項仍需最新品項交叉驗證"
   },
   {
     "n": "Megestrol acetate",
@@ -4948,13 +4948,13 @@ var D=[
     "gap": "完全未給付",
     "nhiCond": "現行給付為AIDS/癌症惡病質體重減輕，不是NCCN乳癌內分泌治療情境。",
     "nhiP": "5.3.6 Megestrol口服液劑",
-    "gapNote": "現行給付為AIDS/癌症惡病質體重減輕，不是NCCN乳癌內分泌治療情境。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "現行給付為AIDS/癌症惡病質體重減輕，不是NCCN乳癌內分泌治療情境。（非第9節直接規範，現行品項待完整交叉驗證）",
     "fda": 1993,
     "nhiDate": "—",
     "sid": "SCN-010",
     "pref": "Useful in certain circumstances",
     "nhiUrl": "https://www.nhi.gov.tw/ch/dl-42511-66ac909b574f4f5c9c1c96042873cab4-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "沿用既有分類；第5節／一般品項仍需最新品項交叉驗證"
   },
   {
     "n": "Fulvestrant — 二線後線",
@@ -4968,14 +4968,14 @@ var D=[
     "nccnP": "p88",
     "gap": "部分給付",
     "nhiCond": "現行9.130單用Fulvestrant限ER陽性局部晚期／轉移性乳癌之停經病人，且須為接受輔助抗雌激素後復發或使用抗雌激素治療仍惡化；NCCN同列亦涵蓋停經前但接受卵巢抑制／去勢者，故僅部分對應。",
-    "nhiP": "9.130 Fulvestrant（現行條文，自115/6/1版本）",
-    "gapNote": "健保單藥條件限停經、ER陽性且符合既往抗雌激素治療後復發／惡化；NCCN HR+/HER2−晚期內分泌情境較廣，故判定部分給付。（V78給付判定延用；待最新全文複核）",
+    "nhiP": "9.130(1)（115.12.1現行）",
+    "gapNote": "現行9.130單用Fulvestrant限ER陽性局部晚期／轉移性乳癌之停經病人，且須為接受輔助抗雌激素後復發或使用抗雌激素治療仍惡化；NCCN同列亦涵蓋停經前但接受卵巢抑制／去勢者，故僅部分對應。",
     "fda": 2002,
     "nhiDate": "115/01/01",
     "sid": "SCN-011",
     "pref": "Other recommended",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Palbociclib + AI — 一線",
@@ -4995,8 +4995,8 @@ var D=[
     "nhiDate": "115/12/01",
     "sid": "SCN-012",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-104108-0d9c7d9a66224a27951e2b50a377e2f8-1.pdf",
-    "review": "115/12/1 修訂已核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Palbociclib + Fulvestrant — 既往未用 CDK4/6i 之轉移後線",
@@ -5016,8 +5016,8 @@ var D=[
     "nhiDate": "115/12/01",
     "sid": "SCN-013",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-104108-0d9c7d9a66224a27951e2b50a377e2f8-1.pdf",
-    "review": "115/12/1 修訂已核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Ribociclib + AI — 一線",
@@ -5037,8 +5037,8 @@ var D=[
     "nhiDate": "115/12/01",
     "sid": "SCN-014",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-104108-0d9c7d9a66224a27951e2b50a377e2f8-1.pdf",
-    "review": "115/12/1 修訂已核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Ribociclib + Fulvestrant — HR+/HER2− 特定一線／後線",
@@ -5058,13 +5058,13 @@ var D=[
     "nhiDate": "115/12/01",
     "sid": "SCN-015",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-104108-0d9c7d9a66224a27951e2b50a377e2f8-1.pdf",
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "biomarker": "HR-positive / HER2-negative",
     "setting": "Recurrent unresectable / Stage IV (M1)",
     "line": "第一線（輔助內分泌治療中進展／完成後12個月內復發）或第二／後續線（先前未使用CDK4/6 inhibitor）",
     "eligibility": "疾病於輔助內分泌治療期間進展或完成後 12 個月內復發；或第二／後續線且先前未使用 CDK4/6 inhibitor。",
     "regimen": "Fulvestrant + Ribociclib",
-    "review": "115/12/1 修訂已核對"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "AI + Abemaciclib — HR+/HER2−轉移一線",
@@ -5079,13 +5079,13 @@ var D=[
     "gap": "完全未給付",
     "nhiCond": "現行9.72僅列ribociclib/palbociclib；9.107 Abemaciclib僅收載HR+/HER2−高風險早期乳癌輔助療法，未見轉移性Abemaciclib給付。",
     "nhiP": "9.72 / 9.107 Abemaciclib對照",
-    "gapNote": "現行9.72僅列ribociclib/palbociclib；9.107 Abemaciclib僅收載HR+/HER2−高風險早期乳癌輔助療法，未見轉移性Abemaciclib給付。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "現行9.72僅列ribociclib/palbociclib；9.107 Abemaciclib僅收載HR+/HER2−高風險早期乳癌輔助療法，未見轉移性Abemaciclib給付。",
     "fda": 2017,
     "nhiDate": "109/10/01",
     "sid": "SCN-016-A",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Fulvestrant + Abemaciclib — 內分泌進展後",
@@ -5100,18 +5100,18 @@ var D=[
     "gap": "完全未給付",
     "nhiCond": "Abemaciclib成分本身已有早期乳癌健保給付（9.107），但該給付限HR+/HER2−、淋巴結陽性且高復發風險之早期乳癌輔助治療；Fulvestrant於晚期／轉移性乳癌與CDK4/6抑制劑併用之現行規定（9.130）未涵蓋Abemaciclib。因此本列Fulvestrant + Abemaciclib晚期／轉移性治療組合尚未給付。",
     "nhiP": "9.107 Abemaciclib / 9.130 Fulvestrant",
-    "gapNote": "成分層級：Abemaciclib早期乳癌已有健保給付；情境層級：Fulvestrant + Abemaciclib晚期／轉移性組合目前尚未給付。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "Abemaciclib成分本身已有早期乳癌健保給付（9.107），但該給付限HR+/HER2−、淋巴結陽性且高復發風險之早期乳癌輔助治療；Fulvestrant於晚期／轉移性乳癌與CDK4/6抑制劑併用之現行規定（9.130）未涵蓋Abemaciclib。因此本列Fulvestrant + Abemaciclib晚期／轉移性治療組合尚未給付。",
     "fda": 2017,
     "nhiDate": "109/10/01",
     "sid": "SCN-016-B",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "biomarker": "HR-positive / HER2-negative",
     "setting": "Recurrent unresectable / Stage IV (M1)",
     "line": "第一線（輔助內分泌治療中進展／完成後12個月內復發）或第二／後續線（先前未使用CDK4/6 inhibitor）",
     "eligibility": "屬晚期／復發不可切除／Stage IV HR+/HER2−情境；既往輔助內分泌治療史僅是分線與適用條件，不代表本列為早期輔助治療。",
     "regimen": "Fulvestrant + Abemaciclib",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Abemaciclib + 內分泌治療 — 高風險早期 HR+/HER2−",
@@ -5131,8 +5131,8 @@ var D=[
     "nhiDate": "115/12/01",
     "sid": "SCN-017",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-104108-0d9c7d9a66224a27951e2b50a377e2f8-1.pdf",
-    "review": "115/12/1 修訂已核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Ribociclib + AI — 高風險早期 HR+/HER2−",
@@ -5152,8 +5152,8 @@ var D=[
     "nhiDate": "115/12/01",
     "sid": "SCN-018",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-104108-0d9c7d9a66224a27951e2b50a377e2f8-1.pdf",
-    "review": "115/12/1 修訂已核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Olaparib — 早期輔助 HR+",
@@ -5168,12 +5168,12 @@ var D=[
     "gap": "部分給付",
     "nhiCond": "9.85(4)限曾接受前導性或術後輔助性化療且具germline BRCA1/2、HER2陰性之高復發風險早期乳癌；須完成至少6個週期之規定化療、最後一次治療完成後12週內開始，並須事前審查；術後輔助olaparib與pembrolizumab僅能擇一給付。 HR陽性/HER2陰性者另依non-pCR或術後≥4個陽性淋巴結等健保高風險條件判定。",
     "nhiP": "9.85(4) PARP抑制劑—Olaparib高復發風險早期乳癌",
-    "gapNote": "健保對既往化療週期、開始時序、病理高風險條件、事前審查及與pembrolizumab互斥均有額外限制；相較NCCN情境較窄，故部分給付。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "9.85(4)限曾接受前導性或術後輔助性化療且具germline BRCA1/2、HER2陰性之高復發風險早期乳癌；須完成至少6個週期之規定化療、最後一次治療完成後12週內開始，並須事前審查；術後輔助olaparib與pembrolizumab僅能擇一給付。 HR陽性/HER2陰性者另依non-pCR或術後≥4個陽性淋巴結等健保高風險條件判定。",
     "fda": 2022,
     "nhiDate": "114/06/01",
     "sid": "SCN-019",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "biomarker": "germline BRCA1/2 pathogenic variant；HER2-negative",
     "setting": "Adjuvant / Early breast cancer",
     "line": "術後輔助治療 1 年",
@@ -5181,7 +5181,7 @@ var D=[
     "regimen": "Olaparib",
     "nccnNote": "NCCN 來源存在內部差異：treatment algorithm / regimen pages（p29、p72）支持 Category 1；Discussion p171 對 HR+ high-risk adjuvant Olaparib 描述為 Category 2A。本儀表板以 treatment algorithm / regimen table 作為臨床情境分級主要依據。",
     "nccnNoteShort": "Algorithm / regimen：Category 1；Discussion p171：Category 2A",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Olaparib — 早期輔助 TNBC",
@@ -5196,13 +5196,13 @@ var D=[
     "gap": "部分給付",
     "nhiCond": "9.85(4)限曾接受前導性或術後輔助性化療且具germline BRCA1/2、HER2陰性之高復發風險早期乳癌；須完成至少6個週期之規定化療、最後一次治療完成後12週內開始，並須事前審查；術後輔助olaparib與pembrolizumab僅能擇一給付。 TNBC者須符合前導性化療後non-pCR，或術後輔助化療族群之pN1以上／pN0且pT2以上等健保高風險條件。",
     "nhiP": "9.85(4) PARP抑制劑—Olaparib高復發風險早期乳癌",
-    "gapNote": "健保對既往化療週期、開始時序、TNBC病理高風險條件、事前審查及與pembrolizumab互斥均有額外限制；相較NCCN情境較窄，故部分給付。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "9.85(4)限曾接受前導性或術後輔助性化療且具germline BRCA1/2、HER2陰性之高復發風險早期乳癌；須完成至少6個週期之規定化療、最後一次治療完成後12週內開始，並須事前審查；術後輔助olaparib與pembrolizumab僅能擇一給付。 TNBC者須符合前導性化療後non-pCR，或術後輔助化療族群之pN1以上／pN0且pT2以上等健保高風險條件。",
     "fda": 2022,
     "nhiDate": "114/06/01",
     "sid": "SCN-020",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Olaparib — gBRCA1/2、HER2-negative 轉移性乳癌",
@@ -5217,19 +5217,19 @@ var D=[
     "gap": "部分給付",
     "nhiCond": "轉移性Olaparib健保乳癌條款限TNBC且gBRCA1/2；NCCN情境較廣，故只部分涵蓋。",
     "nhiP": "9.85(2) PARP抑制劑—三陰性乳癌",
-    "gapNote": "轉移性Olaparib健保乳癌條款限TNBC且gBRCA1/2；NCCN情境較廣，故只部分涵蓋。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "轉移性Olaparib健保乳癌條款限TNBC且gBRCA1/2；NCCN情境較廣，故只部分涵蓋。",
     "fda": 2018,
     "nhiDate": "109/11/01",
     "sid": "SCN-021",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "biomarker": "germline BRCA1/2 pathogenic variant；HER2-negative",
     "setting": "Recurrent unresectable / Stage IV (M1)",
     "line": "較早線次；可依臨床情境於後線使用",
     "eligibility": "本 Category 1 情境限 HER2-negative（HR+/HER2− 或 TNBC）。HER2-positive + gBRCA1/2 於 p93 footnote 被列為較低層級證據，屬 Category 2A，故不納入本列。",
     "regimen": "Olaparib",
     "nccnNote": "HER2-positive gBRCA1/2 breast cancer 為例外：NCCN p93 footnote 指出該 setting 證據層級較低，為 Category 2A。",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Talazoparib — gBRCA1/2 TNBC 轉移性乳癌",
@@ -5244,19 +5244,19 @@ var D=[
     "gap": "部分給付",
     "nhiCond": "9.85(2)限18歲以上局部晚期／轉移性TNBC，須具germline BRCA1/2突變，且曾接受前導性、術後輔助性或轉移性化療，或屬無法接受化療者；另須事前審查並定期提出無惡化證據。",
     "nhiP": "9.85(2) PARP抑制劑—Talazoparib三陰性乳癌",
-    "gapNote": "NCCN gBRCA1/2 TNBC可於較早線次使用PARP抑制劑；健保另加年齡、既往化療／無法化療、檢測及事前審查條件，因此僅部分涵蓋NCCN情境。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "9.85(2)限18歲以上局部晚期／轉移性TNBC，須具germline BRCA1/2突變，且曾接受前導性、術後輔助性或轉移性化療，或屬無法接受化療者；另須事前審查並定期提出無惡化證據。",
     "fda": 2018,
     "nhiDate": "109/11/01",
     "sid": "SCN-022",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "biomarker": "germline BRCA1/2 pathogenic variant；TNBC",
     "setting": "Recurrent unresectable / Stage IV (M1)",
     "line": "第一線或第二線／較早線次",
     "eligibility": "本列明確限定 TNBC + germline BRCA1/2 pathogenic variant，以使標題與 subtype 一致；HER2-positive gBRCA1/2 不納入本 Category 1 情境。",
     "regimen": "Talazoparib",
     "nccnNote": "HER2-positive gBRCA1/2 breast cancer 於 p93 footnote 為 Category 2A；本列僅呈現 TNBC Category 1 / Preferred 情境。",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Olaparib — PALB2突變",
@@ -5271,13 +5271,13 @@ var D=[
     "gap": "完全未給付",
     "nhiCond": "乳癌給付基因條件為gBRCA1/2，未涵蓋PALB2。",
     "nhiP": "9.85 PARP抑制劑",
-    "gapNote": "乳癌給付基因條件為gBRCA1/2，未涵蓋PALB2。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "乳癌給付基因條件為gBRCA1/2，未涵蓋PALB2。",
     "fda": 2025,
     "nhiDate": "—",
     "sid": "SCN-023",
     "pref": "Other recommended",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Inavolisib + Palbociclib + Fulvestrant — PIK3CA+ HR+/HER2− 轉移性",
@@ -5290,15 +5290,15 @@ var D=[
     "ctx": "HR+/HER2−、PIK3CA activating mutation、內分泌抗藥之晚期／轉移性乳癌；Fulvestrant + Inavolisib + Palbociclib。",
     "nccnP": "p95",
     "gap": "完全未給付",
-    "nhiCond": "截至2026-09-11第9節未見Inavolisib給付條款；故三聯方案不列健保給付。",
-    "nhiP": "現行第9節未列Inavolisib乳癌給付",
-    "gapNote": "截至2026-09-11第9節未見Inavolisib給付條款；故三聯方案不列健保給付。（V78給付判定延用；待最新全文複核）",
+    "nhiCond": "115.11.23第9節全文未列Inavolisib之給付規定；未確認本治療方案有健保給付途徑。",
+    "nhiP": "第9節全文成分檢索（115.11.23）",
+    "gapNote": "115.11.23第9節全文未列Inavolisib之給付規定；未確認本治療方案有健保給付途徑。",
     "fda": 2024,
     "nhiDate": "—",
     "sid": "SCN-024",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Alpelisib + Fulvestrant — PIK3CA-mutated HR+/HER2− 後線",
@@ -5311,21 +5311,21 @@ var D=[
     "ctx": "PIK3CA activating mutation、HR+/HER2− 復發不可切除／轉移性乳癌之後線 Alpelisib + Fulvestrant。",
     "nccnP": "p88、p95",
     "gap": "部分給付",
-    "nhiCond": "曾接受CDK4/6抑制劑後惡化、停經後、HR+、HER2−、PIK3CA突變，需事前審查。",
-    "nhiP": "9.129 Alpelisib + 9.130 Fulvestrant",
-    "gapNote": "曾接受CDK4/6抑制劑後惡化、停經後、HR+、HER2−、PIK3CA突變，需事前審查。（V78給付判定延用；待最新全文複核）",
+    "nhiCond": "停經後、ER或PR>30%、HER2陰性、PIK3CA突變，CDK4/6抑制劑治療後惡化；與fulvestrant併用、事前審查，與capivasertib方案擇一。",
+    "nhiP": "9.129、9.130",
+    "gapNote": "停經後、ER或PR>30%、HER2陰性、PIK3CA突變，CDK4/6抑制劑治療後惡化；與fulvestrant併用、事前審查，與capivasertib方案擇一。",
     "fda": 2019,
     "nhiDate": "115/01/01",
     "sid": "SCN-025",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "biomarker": "PIK3CA activating mutation",
     "setting": "Recurrent unresectable / Stage IV (M1)",
     "line": "第二／後續線",
     "eligibility": "PIK3CA activating mutation、HR+/HER2−。NCCN biomarker table 不把『先前 CDK4/6 inhibitor failure』寫成此 recommendation 的一律必要條件；台灣健保條件則較窄。",
     "regimen": "Alpelisib + Fulvestrant",
     "nccnNote": "NCCN 情境較台灣健保條件寬；健保仍要求特定先前 CDK4/6 inhibitor 治療條件，因此本列由完全給付改判為部分給付。",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Capivasertib + Fulvestrant",
@@ -5340,13 +5340,13 @@ var D=[
     "gap": "部分給付",
     "nhiCond": "自115/6/1起，9.135限曾接受CDK4/6抑制劑後惡化之停經後轉移性乳癌，須HR陽性（ER或PR>30%）、HER2陰性且具PIK3CA/AKT1/PTEN任一變異；需事前審查、每12週再申請，PIK3CA變異者與alpelisib+fulvestrant僅能擇一給付。",
     "nhiP": "9.135 Capivasertib + 9.130 Fulvestrant（自115/6/1生效）",
-    "gapNote": "NCCN HR+/HER2−精準治療路徑亦可涵蓋停經前但接受卵巢抑制／去勢的病人；台灣健保限停經後且另有檢測、事前審查與互斥規定，故情境層級判定部分給付。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "自115/6/1起，9.135限曾接受CDK4/6抑制劑後惡化之停經後轉移性乳癌，須HR陽性（ER或PR>30%）、HER2陰性且具PIK3CA/AKT1/PTEN任一變異；需事前審查、每12週再申請，PIK3CA變異者與alpelisib+fulvestrant僅能擇一給付。",
     "fda": 2023,
     "nhiDate": "115/06/01",
     "sid": "SCN-026",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-19908-b6111-3258-1.html",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Everolimus + Exemestane",
@@ -5359,15 +5359,15 @@ var D=[
     "ctx": "HR+/HER2− 轉移性乳癌之二線／後線 endocrine-based therapy；Everolimus + endocrine therapy，現表以 Exemestane 組合作代表。",
     "nccnP": "p88",
     "gap": "部分給付",
-    "nhiCond": "與Exemestane併用；需先前非類固醇AI治療無效、未曾用Exemestane、無visceral crisis；與Tucidinostat擇一，且需事前審查。",
-    "nhiP": "9.36.1 Everolimus",
-    "gapNote": "與Exemestane併用；需先前非類固醇AI治療無效、未曾用Exemestane、無visceral crisis；與Tucidinostat擇一，且需事前審查。（V78給付判定延用；待最新全文複核）",
+    "nhiCond": "限與exemestane併用，非類固醇AI失敗且未曾用exemestane，HR+/HER2−且無器官轉移危急症狀；與tucidinostat擇一，everolimus失敗後不得申請CDK4/6抑制劑。",
+    "nhiP": "9.36.1(4)",
+    "gapNote": "限與exemestane併用，非類固醇AI失敗且未曾用exemestane，HR+/HER2−且無器官轉移危急症狀；與tucidinostat擇一，everolimus失敗後不得申請CDK4/6抑制劑。",
     "fda": 2012,
     "nhiDate": "104/09/01",
     "sid": "SCN-027",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Elacestrant — ESR1-mutated HR+/HER2− 後線",
@@ -5380,20 +5380,20 @@ var D=[
     "ctx": "ESR1 變異 HR+/HER2− 轉移性乳癌，AI合併CDK4/6抑制劑治療中或治療後進展。",
     "nccnP": "p95",
     "gap": "完全未給付",
-    "nhiCond": "截至2026-09-11第9節未見Elacestrant乳癌給付條款。",
-    "nhiP": "現行第9節未列Elacestrant",
-    "gapNote": "截至2026-09-11第9節未見Elacestrant乳癌給付條款。（V78給付判定延用；待最新全文複核）",
+    "nhiCond": "115.11.23第9節全文未列Elacestrant之給付規定；未確認本治療方案有健保給付途徑。",
+    "nhiP": "第9節全文成分檢索（115.11.23）",
+    "gapNote": "115.11.23第9節全文未列Elacestrant之給付規定；未確認本治療方案有健保給付途徑。",
     "fda": 2023,
     "nhiDate": "—",
     "sid": "SCN-029",
     "pref": "Other recommended",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "biomarker": "ESR1 mutation",
     "setting": "Recurrent unresectable / Stage IV (M1)",
     "line": "後續線",
     "eligibility": "AI + CDK4/6i治療期間或之後疾病進展。",
     "regimen": "Elacestrant",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Imlunestrant + Abemaciclib — 轉移性後線",
@@ -5406,18 +5406,18 @@ var D=[
     "ctx": "ESR1 變異 HR+/HER2− 轉移性乳癌；Imlunestrant + Abemaciclib，依 EMBER-3 證據。",
     "nccnP": "p95",
     "gap": "完全未給付",
-    "nhiCond": "未見Imlunestrant給付，且轉移性Abemaciclib亦不在現行9.107範圍。",
-    "nhiP": "現行第9節未列Imlunestrant；9.107 Abemaciclib僅早期",
-    "gapNote": "未見Imlunestrant給付，且轉移性Abemaciclib亦不在現行9.107範圍。（V78給付判定延用；待最新全文複核）",
+    "nhiCond": "115.11.23第9節全文未列Imlunestrant之給付規定；未確認本治療方案有健保給付途徑。",
+    "nhiP": "第9節全文成分檢索（115.11.23）",
+    "gapNote": "115.11.23第9節全文未列Imlunestrant之給付規定；未確認本治療方案有健保給付途徑。",
     "fda": 2025,
     "nhiDate": "—",
     "sid": "SCN-030",
     "pref": "Other recommended",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "biomarker": "ESR1 mutation",
     "regimen": "Imlunestrant + Abemaciclib",
     "line": "後續線",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Pembrolizumab — 早期 TNBC 術後延續治療",
@@ -5432,13 +5432,13 @@ var D=[
     "gap": "部分給付",
     "nhiCond": "術後Pembrolizumab僅限已接受規定術前方案且手術後non-pCR者，最多9療程；故對廣義術後延續情境為部分涵蓋。",
     "nhiP": "9.69 免疫檢查點抑制劑—早期TNBC",
-    "gapNote": "術後Pembrolizumab僅限已接受規定術前方案且手術後non-pCR者，最多9療程；故對廣義術後延續情境為部分涵蓋。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "術後Pembrolizumab僅限已接受規定術前方案且手術後non-pCR者，最多9療程；故對廣義術後延續情境為部分涵蓋。",
     "fda": 2021,
     "nhiDate": "114/06/01",
     "sid": "SCN-031",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Chemotherapy + Pembrolizumab — PD-L1 CPS≥10 轉移 TNBC 一線",
@@ -5453,13 +5453,13 @@ var D=[
     "gap": "完全未給付",
     "nhiCond": "現行乳癌Pembrolizumab給付集中早期TNBC；未見PD-L1 CPS≥10轉移TNBC第一線給付。",
     "nhiP": "9.69 免疫檢查點抑制劑",
-    "gapNote": "現行乳癌Pembrolizumab給付集中早期TNBC；未見PD-L1 CPS≥10轉移TNBC第一線給付。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "現行乳癌Pembrolizumab給付集中早期TNBC；未見PD-L1 CPS≥10轉移TNBC第一線給付。",
     "fda": 2020,
     "nhiDate": "—",
     "sid": "SCN-032",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Dostarlimab — MSI-H/dMMR",
@@ -5474,18 +5474,18 @@ var D=[
     "gap": "完全未給付",
     "nhiCond": "現行dMMR/MSI-H Dostarlimab給付為子宮內膜癌，不是乳癌。",
     "nhiP": "9.69 / 9.2 Dostarlimab",
-    "gapNote": "現行dMMR/MSI-H Dostarlimab給付為子宮內膜癌，不是乳癌。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "現行dMMR/MSI-H Dostarlimab給付為子宮內膜癌，不是乳癌。",
     "fda": 2021,
     "nhiDate": "—",
     "sid": "SCN-033",
     "pref": "Useful in certain circumstances",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "biomarker": "MSI-H / dMMR",
     "setting": "Unresectable / metastatic biomarker-directed therapy",
     "line": "後續線",
     "eligibility": "既往治療後進展（progressed on/following prior treatment），且無滿意替代治療選項（no satisfactory alternative treatment options）。",
     "regimen": "Dostarlimab-gxly",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Pembrolizumab — TMB-H",
@@ -5500,18 +5500,18 @@ var D=[
     "gap": "完全未給付",
     "nhiCond": "現行第9節未列TMB-H乳癌之跨癌別Pembrolizumab給付。",
     "nhiP": "9.69 免疫檢查點抑制劑",
-    "gapNote": "現行第9節未列TMB-H乳癌之跨癌別Pembrolizumab給付。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "現行第9節未列TMB-H乳癌之跨癌別Pembrolizumab給付。",
     "fda": 2020,
     "nhiDate": "—",
     "sid": "SCN-034",
     "pref": "Useful in certain circumstances",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "biomarker": "TMB-H ≥13 mut/Mb",
     "setting": "Unresectable / metastatic biomarker-directed therapy",
     "line": "後續線",
     "eligibility": "TMB-H ≥13 mut/Mb；既往治療後進展，且無滿意替代治療選項。",
     "regimen": "Pembrolizumab",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Pembrolizumab — MSI-H/dMMR",
@@ -5526,18 +5526,18 @@ var D=[
     "gap": "完全未給付",
     "nhiCond": "現行MSI-H/dMMR Pembrolizumab給付有大腸直腸癌等適應症，但未列乳癌。",
     "nhiP": "9.69 免疫檢查點抑制劑",
-    "gapNote": "現行MSI-H/dMMR Pembrolizumab給付有大腸直腸癌等適應症，但未列乳癌。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "現行MSI-H/dMMR Pembrolizumab給付有大腸直腸癌等適應症，但未列乳癌。",
     "fda": 2017,
     "nhiDate": "—",
     "sid": "SCN-035",
     "pref": "Useful in certain circumstances",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "biomarker": "MSI-H / dMMR",
     "setting": "Unresectable / metastatic biomarker-directed therapy",
     "line": "後續線",
     "eligibility": "既往治療後進展，且無滿意替代治療選項。",
     "regimen": "Pembrolizumab",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "T-DXd — HER2+ 轉移二／三線",
@@ -5552,13 +5552,13 @@ var D=[
     "gap": "部分給付",
     "nhiCond": "HER2+轉移二線須既往trastuzumab+taxane等、主要臟器轉移、事前審查，且最多18療程；故部分涵蓋NCCN二/三線情境。",
     "nhiP": "9.115 Trastuzumab deruxtecan",
-    "gapNote": "HER2+轉移二線須既往trastuzumab+taxane等、主要臟器轉移、事前審查，且最多18療程；故部分涵蓋NCCN二/三線情境。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "HER2+轉移二線須既往trastuzumab+taxane等、主要臟器轉移、事前審查，且最多18療程；故部分涵蓋NCCN二/三線情境。",
     "fda": 2019,
     "nhiDate": "114/02/01",
     "sid": "SCN-036",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "T-DXd — HR+/HER2− HER2-low二線",
@@ -5573,13 +5573,13 @@ var D=[
     "gap": "完全未給付",
     "nhiCond": "HER2-low條款明定ER、PR皆陰性，故不涵蓋HR+/HER2− HER2-low。",
     "nhiP": "9.115 Trastuzumab deruxtecan",
-    "gapNote": "HER2-low條款明定ER、PR皆陰性，故不涵蓋HR+/HER2− HER2-low。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "HER2-low條款明定ER、PR皆陰性，故不涵蓋HR+/HER2− HER2-low。",
     "fda": 2022,
     "nhiDate": "114/02/01",
     "sid": "SCN-037-A",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "T-DXd — TNBC HER2-low、無 gBRCA1/2 PV 二線",
@@ -5594,18 +5594,18 @@ var D=[
     "gap": "部分給付",
     "nhiCond": "ER/PR陰性、HER2-low、ECOG≤1、接受過至少一種化療、事前審查等；NCCN情境較廣，故部分涵蓋。",
     "nhiP": "9.115 Trastuzumab deruxtecan",
-    "gapNote": "ER/PR陰性、HER2-low、ECOG≤1、接受過至少一種化療、事前審查等；NCCN情境較廣，故部分涵蓋。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "ER/PR陰性、HER2-low、ECOG≤1、接受過至少一種化療、事前審查等；NCCN情境較廣，故部分涵蓋。",
     "fda": 2022,
     "nhiDate": "114/02/01",
     "sid": "SCN-037-B",
     "pref": "Other recommended",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "biomarker": "HER2 IHC 1+ 或 2+/ISH−；no germline BRCA1/2 PV",
     "setting": "Recurrent unresectable / Stage IV (M1) TNBC",
     "line": "第二線",
     "eligibility": "TNBC + HER2 IHC 1+ 或 2+/ISH negative，且 no germline BRCA1/2 pathogenic variant。若二線未使用，NCCN footnote 允許後線考慮；特定快速術後進展亦有一線延伸說明。",
     "regimen": "Fam-trastuzumab deruxtecan-nxki (T-DXd)",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Sacituzumab govitecan — TNBC 二線",
@@ -5620,18 +5620,18 @@ var D=[
     "gap": "部分給付",
     "nhiCond": "TNBC與HR+/HER2−各有嚴格前治療、ECOG、事前審查與互斥條件；因此只部分涵蓋NCCN情境。",
     "nhiP": "9.106 Sacituzumab govitecan",
-    "gapNote": "TNBC與HR+/HER2−各有嚴格前治療、ECOG、事前審查與互斥條件；因此只部分涵蓋NCCN情境。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "TNBC與HR+/HER2−各有嚴格前治療、ECOG、事前審查與互斥條件；因此只部分涵蓋NCCN情境。",
     "fda": 2020,
     "nhiDate": "113/02/01",
     "sid": "SCN-038",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "biomarker": "TNBC",
     "setting": "Recurrent unresectable / Stage IV (M1) TNBC",
     "line": "第二線",
     "eligibility": "以 NCCN p92 的 Second Line『Any』情境作為本列；若二線未使用，可於後線考慮。",
     "regimen": "Sacituzumab govitecan-hziy",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Sacituzumab govitecan — HR+/HER2−、不適合 T-DXd 之二線",
@@ -5644,20 +5644,20 @@ var D=[
     "ctx": "HR+/HER2− 轉移性乳癌；不適合 Fam-trastuzumab deruxtecan-nxki 時之 Sacituzumab govitecan。",
     "nccnP": "p91",
     "gap": "部分給付",
-    "nhiCond": "TNBC與HR+/HER2−各有嚴格前治療、ECOG、事前審查與互斥條件；因此只部分涵蓋NCCN情境。",
-    "nhiP": "9.106 Sacituzumab govitecan",
-    "gapNote": "TNBC與HR+/HER2−各有嚴格前治療、ECOG、事前審查與互斥條件；因此只部分涵蓋NCCN情境。（V78給付判定延用；待最新全文複核）",
+    "nhiCond": "HR+/HER2−局部晚期不可切除或轉移性乳癌；排除活動性腦轉移，曾用CDK4/6抑制劑≤12個月且有內臟轉移，曾接受至少兩線轉移性化療；事前審查。",
+    "nhiP": "9.106(2)",
+    "gapNote": "HR+/HER2−局部晚期不可切除或轉移性乳癌；排除活動性腦轉移，曾用CDK4/6抑制劑≤12個月且有內臟轉移，曾接受至少兩線轉移性化療；事前審查。",
     "fda": 2023,
     "nhiDate": "114/10/01",
     "sid": "SCN-039",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "biomarker": "HR-positive / HER2-negative",
     "setting": "Recurrent unresectable / Stage IV (M1)",
     "line": "第二線／後線（若先前未使用）",
     "eligibility": "不適合 T-DXd；NCCN footnote 並列先前 endocrine therapy、CDK4/6 inhibitor，以及至少兩線 chemotherapy（其中一線為 taxane，且至少一線在 metastatic setting）等前治療背景。",
     "regimen": "Sacituzumab govitecan-hziy",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "T-DM1 — HER2+ 術前治療後殘存病灶",
@@ -5672,13 +5672,13 @@ var D=[
     "gap": "部分給付",
     "nhiCond": "術前化療+trastuzumab後殘存病灶，且須符合淋巴結/ER/腫瘤大小、治療起始時間、14療程上限等條件。",
     "nhiP": "9.87 Trastuzumab emtansine—早期",
-    "gapNote": "術前化療+trastuzumab後殘存病灶，且須符合淋巴結/ER/腫瘤大小、治療起始時間、14療程上限等條件。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "術前化療+trastuzumab後殘存病灶，且須符合淋巴結/ER/腫瘤大小、治療起始時間、14療程上限等條件。",
     "fda": 2019,
     "nhiDate": "113/08/01",
     "sid": "SCN-040",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "T-DM1 — HER2+ 轉移性二／三線",
@@ -5693,18 +5693,18 @@ var D=[
     "gap": "部分給付",
     "nhiCond": "限HER2+轉移二線、既往trastuzumab/taxane、主要臟器轉移，且有事審與10個月/13療程上限。",
     "nhiP": "9.87 Trastuzumab emtansine—轉移性",
-    "gapNote": "限HER2+轉移二線、既往trastuzumab/taxane、主要臟器轉移，且有事審與10個月/13療程上限。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "限HER2+轉移二線、既往trastuzumab/taxane、主要臟器轉移，且有事審與10個月/13療程上限。",
     "fda": 2013,
     "nhiDate": "113/08/01",
     "sid": "SCN-041",
     "pref": "",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "biomarker": "HER2-positive",
     "setting": "Recurrent unresectable / Stage IV (M1) HER2-positive",
     "line": "第二／第三線；若不適合 T-DXd 可考慮二線，亦可第三線以上",
     "eligibility": "HER2-positive metastatic disease；NCCN footnote 說明 T-DM1 可作第三線以上，若不適合 T-DXd 亦可考慮第二線。",
     "regimen": "Ado-trastuzumab emtansine (T-DM1)",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "T-DXd — HER2+ 高風險殘存病灶",
@@ -5719,13 +5719,13 @@ var D=[
     "gap": "完全未給付",
     "nhiCond": "現行9.115只列轉移性乳癌，未涵蓋HER2+早期高風險殘存病灶。",
     "nhiP": "9.115 Trastuzumab deruxtecan",
-    "gapNote": "現行9.115只列轉移性乳癌，未涵蓋HER2+早期高風險殘存病灶。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "現行9.115只列轉移性乳癌，未涵蓋HER2+早期高風險殘存病灶。",
     "fda": 2025,
     "nhiDate": "—",
     "sid": "SCN-042",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Datopotamab deruxtecan — HR+/HER2− 轉移二／後線",
@@ -5738,20 +5738,20 @@ var D=[
     "ctx": "HR+/HER2− 不可切除／轉移性乳癌；先前接受 endocrine-based therapy 與 chemotherapy 後之 Datopotamab deruxtecan。",
     "nccnP": "p91",
     "gap": "完全未給付",
-    "nhiCond": "截至2026-09-11查核之現行第9節，未見Datopotamab deruxtecan用於乳癌之健保給付條款；台灣已有藥證不等於健保已給付。",
-    "nhiP": "現行第9節未列Datopotamab deruxtecan乳癌給付",
-    "gapNote": "TFDA已核准Datroway之HR+/HER2−不可切除／轉移性乳癌適應症（先前接受內分泌治療及化學治療）；截至2026-09-11仍未查得對應乳癌健保給付。（V78給付判定延用；待最新全文複核）",
+    "nhiCond": "115.11.23第9節全文未列Datopotamab deruxtecan之給付規定；未確認本治療方案有健保給付途徑。",
+    "nhiP": "第9節全文成分檢索（115.11.23）",
+    "gapNote": "115.11.23第9節全文未列Datopotamab deruxtecan之給付規定；未確認本治療方案有健保給付途徑。",
     "fda": 2025,
     "nhiDate": "—",
     "sid": "SCN-043",
     "pref": "Other recommended",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "biomarker": "HR-positive / HER2-negative",
     "setting": "Unresectable / metastatic",
     "line": "第二／後續線",
     "eligibility": "先前已接受 endocrine-based therapy 及 chemotherapy for unresectable/metastatic disease。",
     "regimen": "Datopotamab deruxtecan-dlnk",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Trastuzumab — HER2+早期標準輔助／標靶延續治療",
@@ -5766,18 +5766,18 @@ var D=[
     "gap": "部分給付",
     "nhiCond": "依淋巴結、ER、腫瘤大小、前後輔助路徑及產品別有不同門檻與療程上限；故對廣義標準輔助情境為部分涵蓋。",
     "nhiP": "9.18 Trastuzumab—早期",
-    "gapNote": "依淋巴結、ER、腫瘤大小、前後輔助路徑及產品別有不同門檻與療程上限；故對廣義標準輔助情境為部分涵蓋。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "依淋巴結、ER、腫瘤大小、前後輔助路徑及產品別有不同門檻與療程上限；故對廣義標準輔助情境為部分涵蓋。",
     "fda": 1998,
     "nhiDate": "—",
     "sid": "SCN-044",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "biomarker": "HER2-positive",
     "setting": "Adjuvant / HER2-directed continuation",
     "line": "早期術後輔助／術前治療後標靶延續",
     "eligibility": "HER2+ early breast cancer；術前治療後無 residual invasive disease，或其他符合 NCCN Category 1 標準輔助 pathway 的情境。排除 pT1a–b N0 小腫瘤特殊情境；node-positive Pertuzumab + Trastuzumab 另列 SCN-046。",
     "regimen": "Trastuzumab-containing HER2-directed adjuvant therapy",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Trastuzumab + 非蒽環化療 — HER2+轉移第四線以上",
@@ -5792,13 +5792,13 @@ var D=[
     "gap": "部分給付",
     "nhiCond": "條款涵蓋轉移性Trastuzumab單用，及化療未治療者與paclitaxel/docetaxel併用；NCCN第四線以上多種非蒽環化療組合未完全一一對應。",
     "nhiP": "9.18 Trastuzumab—轉移性",
-    "gapNote": "條款涵蓋轉移性Trastuzumab單用，及化療未治療者與paclitaxel/docetaxel併用；NCCN第四線以上多種非蒽環化療組合未完全一一對應。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "條款涵蓋轉移性Trastuzumab單用，及化療未治療者與paclitaxel/docetaxel併用；NCCN第四線以上多種非蒽環化療組合未完全一一對應。",
     "fda": 1998,
     "nhiDate": "—",
     "sid": "SCN-045",
     "pref": "",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Pertuzumab + Trastuzumab — HER2+ 早期淋巴結陽性／高風險",
@@ -5813,13 +5813,13 @@ var D=[
     "gap": "部分給付",
     "nhiCond": "限HER2+且腋下淋巴結轉移、無遠處轉移，事前審查，術前/術後合計最多18療程。",
     "nhiP": "9.70 Pertuzumab—早期",
-    "gapNote": "限HER2+且腋下淋巴結轉移、無遠處轉移，事前審查，術前/術後合計最多18療程。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "限HER2+且腋下淋巴結轉移、無遠處轉移，事前審查，術前/術後合計最多18療程。",
     "fda": 2013,
     "nhiDate": "113/12/01",
     "sid": "SCN-046",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Docetaxel + Pertuzumab + Trastuzumab — HER2+轉移一線",
@@ -5834,13 +5834,13 @@ var D=[
     "gap": "部分給付",
     "nhiCond": "明定Pertuzumab + Trastuzumab + Docetaxel第一線；須事前審查，每位病人最多18個月。",
     "nhiP": "9.70 Pertuzumab—轉移性",
-    "gapNote": "明定Pertuzumab + Trastuzumab + Docetaxel第一線；須事前審查，每位病人最多18個月。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "明定Pertuzumab + Trastuzumab + Docetaxel第一線；須事前審查，每位病人最多18個月。",
     "fda": 2012,
     "nhiDate": "108/05/01",
     "sid": "SCN-047-A",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Paclitaxel + Pertuzumab + Trastuzumab — HER2+轉移一線",
@@ -5855,13 +5855,13 @@ var D=[
     "gap": "完全未給付",
     "nhiCond": "現行轉移性P+T條款明定Docetaxel骨幹，未列Paclitaxel骨幹。",
     "nhiP": "9.70 Pertuzumab—轉移性",
-    "gapNote": "現行轉移性P+T條款明定Docetaxel骨幹，未列Paclitaxel骨幹。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "現行轉移性P+T條款明定Docetaxel骨幹，未列Paclitaxel骨幹。",
     "fda": 2012,
     "nhiDate": "108/05/01",
     "sid": "SCN-047-B",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Tucatinib + Cape + Trastuzumab",
@@ -5874,15 +5874,15 @@ var D=[
     "ctx": "HER2陽性轉移二線（含腦轉移患者首選方案）",
     "nccnP": "p93",
     "gap": "完全未給付",
-    "nhiCond": "截至2026-09-11第9節未見Tucatinib乳癌給付條款。",
-    "nhiP": "現行第9節未列Tucatinib",
-    "gapNote": "截至2026-09-11第9節未見Tucatinib乳癌給付條款。（V78給付判定延用；待最新全文複核）",
+    "nhiCond": "115.11.23第9節全文未列Tucatinib之給付規定；未確認本治療方案有健保給付途徑。",
+    "nhiP": "第9節全文成分檢索（115.11.23）",
+    "gapNote": "115.11.23第9節全文未列Tucatinib之給付規定；未確認本治療方案有健保給付途徑。",
     "fda": 2020,
     "nhiDate": "—",
     "sid": "SCN-048",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Lapatinib + Capecitabine",
@@ -5897,13 +5897,13 @@ var D=[
     "gap": "部分給付",
     "nhiCond": "與Capecitabine併用，且須先前anthracycline、taxane、trastuzumab後惡化之HER2+轉移乳癌併腦轉移；故部分涵蓋。",
     "nhiP": "9.47 Lapatinib",
-    "gapNote": "與Capecitabine併用，且須先前anthracycline、taxane、trastuzumab後惡化之HER2+轉移乳癌併腦轉移；故部分涵蓋。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "與Capecitabine併用，且須先前anthracycline、taxane、trastuzumab後惡化之HER2+轉移乳癌併腦轉移；故部分涵蓋。",
     "fda": 2007,
     "nhiDate": "114/02/01",
     "sid": "SCN-049",
     "pref": "",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Neratinib — HR+/HER2+ 高復發風險延伸輔助",
@@ -5916,20 +5916,20 @@ var D=[
     "ctx": "HR-positive、HER2-positive、較高復發風險，且完成 trastuzumab-containing adjuvant therapy 後之 extended adjuvant Neratinib。",
     "nccnP": "p74",
     "gap": "完全未給付",
-    "nhiCond": "截至2026-09-11第9節未見HER2+延伸輔助Neratinib給付條款。",
-    "nhiP": "現行第9節未列Neratinib",
-    "gapNote": "截至2026-09-11第9節未見HER2+延伸輔助Neratinib給付條款。（V78給付判定延用；待最新全文複核）",
+    "nhiCond": "115.11.23第9節全文未列Neratinib之給付規定；未確認本治療方案有健保給付途徑。",
+    "nhiP": "第9節全文成分檢索（115.11.23）",
+    "gapNote": "115.11.23第9節全文未列Neratinib之給付規定；未確認本治療方案有健保給付途徑。",
     "fda": 2017,
     "nhiDate": "—",
     "sid": "SCN-050",
     "pref": "Useful in certain circumstances",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "biomarker": "HR-positive；HER2-positive",
     "setting": "Extended adjuvant",
     "line": "Trastuzumab-containing adjuvant therapy 後",
     "eligibility": "HR-positive + HER2-positive；perceived high risk of recurrence；先前已接受 trastuzumab-containing adjuvant therapy。",
     "regimen": "Neratinib",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Chemo + Trastuzumab — HER2+ 早期微小腫瘤特定情境",
@@ -5941,16 +5941,16 @@ var D=[
     "cat": "Category 2B",
     "ctx": "HER2+ 早期微小腫瘤之選擇性 chemo + trastuzumab 情境；Category 2B，不應與一般早期 trastuzumab Cat1 情境混為一列。",
     "nccnP": "p18",
-    "gap": "部分給付",
-    "nhiCond": "現行有ER/腫瘤大小與產品別門檻；並非所有NCCN微小腫瘤情境皆給付。",
-    "nhiP": "9.18 Trastuzumab—早期無淋巴結轉移",
-    "gapNote": "現行有ER/腫瘤大小與產品別門檻；並非所有NCCN微小腫瘤情境皆給付。（V78給付判定延用；待最新全文複核）",
+    "gap": "完全未給付",
+    "nhiCond": "pT1a、N0腫瘤不超過0.5公分；無淋巴轉移之直接術後輔助給付要求ER陰性腫瘤>0.5公分或ER陽性>1公分。",
+    "nhiP": "9.18(1)(2)",
+    "gapNote": "pT1a、N0腫瘤不超過0.5公分；無淋巴轉移之直接術後輔助給付要求ER陰性腫瘤>0.5公分或ER陽性>1公分。",
     "fda": 1998,
     "nhiDate": "—",
     "sid": "SCN-051",
     "pref": "",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "ddAC → Paclitaxel — HR+/HER2−早期輔助",
@@ -5965,13 +5965,13 @@ var D=[
     "gap": "已給付",
     "nhiCond": "此為regimen層級；各化療成分於乳癌/輔助治療已有健保收載，未另設完整regimen單一條文。",
     "nhiP": "成分給付：9.3/9.5.1 + 既有Cyclophosphamide收載",
-    "gapNote": "此為regimen層級；各化療成分於乳癌/輔助治療已有健保收載，未另設完整regimen單一條文。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "此為regimen層級；各化療成分於乳癌/輔助治療已有健保收載，未另設完整regimen單一條文。（非第9節直接規範，現行品項待完整交叉驗證）",
     "fda": 1990,
     "nhiDate": "—",
     "sid": "SCN-052",
     "pref": "Preferred",
     "nhiUrl": "https://www.nhi.gov.tw/ch/dl-57179-fa113834259c4c18b44e9aa676e28317-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "沿用既有分類；第5節／一般品項仍需最新品項交叉驗證"
   },
   {
     "n": "TC (Docetaxel + Cyclophosphamide)",
@@ -5986,13 +5986,13 @@ var D=[
     "gap": "已給付",
     "nhiCond": "此為regimen層級；各化療成分於乳癌/輔助治療已有健保收載，未另設完整regimen單一條文。",
     "nhiP": "成分給付：9.3/9.5.1 + 既有Cyclophosphamide收載",
-    "gapNote": "此為regimen層級；各化療成分於乳癌/輔助治療已有健保收載，未另設完整regimen單一條文。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "此為regimen層級；各化療成分於乳癌/輔助治療已有健保收載，未另設完整regimen單一條文。（非第9節直接規範，現行品項待完整交叉驗證）",
     "fda": 1996,
     "nhiDate": "—",
     "sid": "SCN-053",
     "pref": "Preferred",
     "nhiUrl": "https://www.nhi.gov.tw/ch/dl-57179-fa113834259c4c18b44e9aa676e28317-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "沿用既有分類；第5節／一般品項仍需最新品項交叉驗證"
   },
   {
     "n": "Carboplatin/Paclitaxel + Pembrolizumab regimen — 早期 TNBC",
@@ -6007,13 +6007,13 @@ var D=[
     "gap": "部分給付",
     "nhiCond": "Pembrolizumab術前方案限非轉移、第II至IIIb期特定cT/N，Carboplatin/Paclitaxel後再接AC/EC + Pembrolizumab；故部分涵蓋廣義Stage II–III。",
     "nhiP": "9.69 + 9.2 + 9.5.1 早期TNBC",
-    "gapNote": "Pembrolizumab術前方案限非轉移、第II至IIIb期特定cT/N，Carboplatin/Paclitaxel後再接AC/EC + Pembrolizumab；故部分涵蓋廣義Stage II–III。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "Pembrolizumab術前方案限非轉移、第II至IIIb期特定cT/N，Carboplatin/Paclitaxel後再接AC/EC + Pembrolizumab；故部分涵蓋廣義Stage II–III。",
     "fda": 2021,
     "nhiDate": "114/06/01",
     "sid": "SCN-054",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Capecitabine — TNBC 術前治療後殘存病灶",
@@ -6028,18 +6028,18 @@ var D=[
     "gap": "完全未給付",
     "nhiCond": "乳癌Capecitabine現行條款限局部晚期/轉移性特定前治療條件；未列TNBC術前治療後殘存病灶之早期輔助。",
     "nhiP": "9.17 Capecitabine",
-    "gapNote": "乳癌Capecitabine現行條款限局部晚期/轉移性特定前治療條件；未列TNBC術前治療後殘存病灶之早期輔助。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "乳癌Capecitabine現行條款限局部晚期/轉移性特定前治療條件；未列TNBC術前治療後殘存病灶之早期輔助。",
     "fda": 1998,
     "nhiDate": "—",
     "sid": "SCN-055",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "biomarker": "TNBC；residual disease",
     "setting": "Adjuvant after preoperative therapy",
     "line": "術後輔助",
     "eligibility": "術前治療需包含 taxane、alkylator 與 anthracycline-based chemotherapy，治療後仍有 residual disease。",
     "regimen": "Capecitabine",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Docetaxel — 轉移性",
@@ -6054,13 +6054,13 @@ var D=[
     "gap": "已給付",
     "nhiCond": "多數Docetaxel品項依許可證乳癌適應症範圍給付；另特定品項亦列局部晚期/轉移性乳癌。",
     "nhiP": "9.3 Docetaxel",
-    "gapNote": "多數Docetaxel品項依許可證乳癌適應症範圍給付；另特定品項亦列局部晚期/轉移性乳癌。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "多數Docetaxel品項依許可證乳癌適應症範圍給付；另特定品項亦列局部晚期/轉移性乳癌。",
     "fda": 1996,
     "nhiDate": "—",
     "sid": "SCN-056",
     "pref": "Other recommended",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Paclitaxel — 轉移性",
@@ -6075,13 +6075,13 @@ var D=[
     "gap": "已給付",
     "nhiCond": "多數Paclitaxel注射劑依許可證乳癌適應症範圍給付；特定產品另有較窄條件，但存在完整乳癌給付品項。",
     "nhiP": "9.5.1 Paclitaxel",
-    "gapNote": "多數Paclitaxel注射劑依許可證乳癌適應症範圍給付；特定產品另有較窄條件，但存在完整乳癌給付品項。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "多數Paclitaxel注射劑依許可證乳癌適應症範圍給付；特定產品另有較窄條件，但存在完整乳癌給付品項。",
     "fda": 1992,
     "nhiDate": "—",
     "sid": "SCN-057",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Doxorubicin — 轉移性",
@@ -6096,13 +6096,13 @@ var D=[
     "gap": "已給付",
     "nhiCond": "一般Doxorubicin為乳癌常用且健保收載之anthracycline成分；第9節另訂的是liposomal doxorubicin特殊規範。",
     "nhiP": "Doxorubicin—健保品項/HTA證據",
-    "gapNote": "一般Doxorubicin為乳癌常用且健保收載之anthracycline成分；第9節另訂的是liposomal doxorubicin特殊規範。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "一般Doxorubicin為乳癌常用且健保收載之anthracycline成分；第9節另訂的是liposomal doxorubicin特殊規範。（非第9節直接規範，現行品項待完整交叉驗證）",
     "fda": 1974,
     "nhiDate": "93/11/01",
     "sid": "SCN-058",
     "pref": "Preferred",
     "nhiUrl": "https://www.nhi.gov.tw/ch/dl-57179-fa113834259c4c18b44e9aa676e28317-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "沿用既有分類；第5節／一般品項仍需最新品項交叉驗證"
   },
   {
     "n": "Capecitabine — 轉移性",
@@ -6117,13 +6117,13 @@ var D=[
     "gap": "部分給付",
     "nhiCond": "轉移性乳癌給付需符合無法使用anthracycline或taxane/anthracycline失敗等條件，故部分涵蓋廣義轉移性單藥情境。",
     "nhiP": "9.17 Capecitabine",
-    "gapNote": "轉移性乳癌給付需符合無法使用anthracycline或taxane/anthracycline失敗等條件，故部分涵蓋廣義轉移性單藥情境。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "轉移性乳癌給付需符合無法使用anthracycline或taxane/anthracycline失敗等條件，故部分涵蓋廣義轉移性單藥情境。",
     "fda": 1998,
     "nhiDate": "—",
     "sid": "SCN-059",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Gemcitabine — 轉移性",
@@ -6138,13 +6138,13 @@ var D=[
     "gap": "已給付",
     "nhiCond": "現行多數Gemcitabine依許可證乳癌適應症範圍給付。",
     "nhiP": "9.4 Gemcitabine",
-    "gapNote": "現行多數Gemcitabine依許可證乳癌適應症範圍給付。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "現行多數Gemcitabine依許可證乳癌適應症範圍給付。",
     "fda": 1996,
     "nhiDate": "94/10/01",
     "sid": "SCN-060",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Eribulin — 轉移後線",
@@ -6156,16 +6156,16 @@ var D=[
     "cat": "Category 2A",
     "ctx": "晚期轉移性乳癌接受多線化學治療失敗後首選",
     "nccnP": "p94",
-    "gap": "已給付",
-    "nhiCond": "轉移乳癌須先前接受過anthracycline與taxane等條件；候選情境已定義為多線後，與條款相符。",
-    "nhiP": "9.48 Eribulin",
-    "gapNote": "轉移乳癌須先前接受過anthracycline與taxane等條件；候選情境已定義為多線後，與條款相符。（V78給付判定延用；待最新全文複核）",
+    "gap": "部分給付",
+    "nhiCond": "須先使用anthracycline及taxane；與ixabepilone擇一且不得互換。廣義多線治療並不必然符合。",
+    "nhiP": "9.48(1)",
+    "gapNote": "須先使用anthracycline及taxane；與ixabepilone擇一且不得互換。廣義多線治療並不必然符合。",
     "fda": 2010,
     "nhiDate": "103/12/01",
     "sid": "SCN-061",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Vinorelbine — 轉移性",
@@ -6180,13 +6180,13 @@ var D=[
     "gap": "已給付",
     "nhiCond": "現行明列轉移性乳癌給付。",
     "nhiP": "9.9 Vinorelbine",
-    "gapNote": "現行明列轉移性乳癌給付。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "現行明列轉移性乳癌給付。",
     "fda": 1994,
     "nhiDate": "91/01/01",
     "sid": "SCN-062",
     "pref": "Preferred",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "nab-Paclitaxel",
@@ -6201,13 +6201,13 @@ var D=[
     "gap": "完全未給付",
     "nhiCond": "現行只給付與Gemcitabine併用作為轉移性胰臟癌第一線，未列乳癌。",
     "nhiP": "9.5.2 Albumin-based paclitaxel",
-    "gapNote": "現行只給付與Gemcitabine併用作為轉移性胰臟癌第一線，未列乳癌。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "現行只給付與Gemcitabine併用作為轉移性胰臟癌第一線，未列乳癌。",
     "fda": 2005,
     "nhiDate": "—",
     "sid": "SCN-063",
     "pref": "Other recommended",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Denosumab / Zoledronic acid / Pamidronate — 骨轉移",
@@ -6222,7 +6222,7 @@ var D=[
     "gap": "部分給付",
     "nhiCond": "乳癌骨轉移給付以蝕骨性骨轉移等條件為主；不同骨修飾藥物條件不完全相同，故對NCCN廣義骨轉移情境列部分給付。",
     "nhiP": "5.5.3 Bisphosphonate + 5.5.4 Denosumab",
-    "gapNote": "乳癌骨轉移給付以蝕骨性骨轉移等條件為主；不同骨修飾藥物條件不完全相同，故對NCCN廣義骨轉移情境列部分給付。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "乳癌骨轉移給付以蝕骨性骨轉移等條件為主；不同骨修飾藥物條件不完全相同，故對NCCN廣義骨轉移情境列部分給付。（非第9節直接規範，現行品項待完整交叉驗證）",
     "fda": 2010,
     "nhiDate": "—",
     "sid": "SCN-064",
@@ -6233,7 +6233,7 @@ var D=[
     "line": "與系統性／內分泌治療併行",
     "eligibility": "Bone metastasis；預期存活 ≥3 個月；腎功能足夠。NCCN 同時要求 calcium / vitamin D 補充與 dental evaluation 等安全性處置。",
     "regimen": "Denosumab / Zoledronic acid / Pamidronate",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "沿用既有分類；第5節／一般品項仍需最新品項交叉驗證"
   },
   {
     "n": "Larotrectinib — NTRK融合",
@@ -6246,20 +6246,20 @@ var D=[
     "ctx": "NTRK1/2/3 gene fusion 之不可切除／轉移性乳癌；無已知 acquired resistance mutation，且無滿意替代治療或既往治療後進展時之 Larotrectinib。",
     "nccnP": "p96",
     "gap": "部分給付",
-    "nhiCond": "NTRK融合實體腫瘤有多項通則；成人乳癌可用範圍較NCCN泛NTRK情境窄，故列部分給付。",
+    "nhiCond": "9.95成人乳癌限曾接受前導、術後輔助或轉移性化療之轉移性分泌型乳腺癌；須符合NTRK融合、無已知後天抗性突變、無合適替代療法及事前審查。",
     "nhiP": "9.95 Larotrectinib",
-    "gapNote": "NTRK融合實體腫瘤有多項通則；成人乳癌可用範圍較NCCN泛NTRK情境窄，故列部分給付。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "9.95成人乳癌限曾接受前導、術後輔助或轉移性化療之轉移性分泌型乳腺癌；須符合NTRK融合、無已知後天抗性突變、無合適替代療法及事前審查。",
     "fda": 2018,
     "nhiDate": "111/03/01",
     "sid": "SCN-065",
     "pref": "Useful in certain circumstances",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "biomarker": "NTRK1/2/3 gene fusion；無已知 acquired resistance mutation",
     "setting": "Locally advanced / metastatic biomarker-directed therapy",
     "line": "特定情況",
     "eligibility": "NTRK1/2/3 gene fusion；無已知 acquired resistance mutation；無滿意替代治療，或既往治療後進展。",
     "regimen": "Larotrectinib",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Entrectinib — NTRK融合",
@@ -6274,18 +6274,18 @@ var D=[
     "gap": "完全未給付",
     "nhiCond": "現行9.93只給付ROS1陽性局部晚期/轉移性NSCLC，未涵蓋NTRK融合乳癌。",
     "nhiP": "9.93 Entrectinib",
-    "gapNote": "現行9.93只給付ROS1陽性局部晚期/轉移性NSCLC，未涵蓋NTRK融合乳癌。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "現行9.93只給付ROS1陽性局部晚期/轉移性NSCLC，未涵蓋NTRK融合乳癌。",
     "fda": 2019,
     "nhiDate": "111/11/01",
     "sid": "SCN-066",
     "pref": "Useful in certain circumstances",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "biomarker": "NTRK1/2/3 gene fusion；無已知 acquired resistance mutation",
     "setting": "Locally advanced / metastatic biomarker-directed therapy",
     "line": "特定情況",
     "eligibility": "NTRK1/2/3 gene fusion；無已知 acquired resistance mutation；無滿意替代治療，或既往治療後進展。",
     "regimen": "Entrectinib",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Selpercatinib — RET融合",
@@ -6298,20 +6298,20 @@ var D=[
     "ctx": "RET gene fusion 之成人局部晚期／轉移性乳癌；既往系統治療後進展或無滿意替代治療選項時之 Selpercatinib。",
     "nccnP": "p96",
     "gap": "完全未給付",
-    "nhiCond": "截至2026-09-11第9節未見RET融合乳癌之Selpercatinib給付。",
-    "nhiP": "現行第9節未列Selpercatinib乳癌/RET融合給付",
-    "gapNote": "截至2026-09-11第9節未見RET融合乳癌之Selpercatinib給付。（V78給付判定延用；待最新全文複核）",
+    "nhiCond": "115.11.23第9節全文未列Selpercatinib之給付規定；未確認本治療方案有健保給付途徑。",
+    "nhiP": "第9節全文成分檢索（115.11.23）",
+    "gapNote": "115.11.23第9節全文未列Selpercatinib之給付規定；未確認本治療方案有健保給付途徑。",
     "fda": 2020,
     "nhiDate": "—",
     "sid": "SCN-067",
     "pref": "Useful in certain circumstances",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "biomarker": "RET gene fusion",
     "setting": "Adult locally advanced / metastatic biomarker-directed therapy",
     "line": "後續線／特定情況",
     "eligibility": "成人 locally advanced / metastatic solid tumor with RET gene fusion；既往 systemic treatment 後進展，或無滿意替代治療選項。",
     "regimen": "Selpercatinib",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Fulvestrant + Neratinib + Trastuzumab — HER2 activating mutation",
@@ -6324,15 +6324,15 @@ var D=[
     "ctx": "HER2 activating mutation之轉移性乳癌：Fulvestrant + Neratinib + Trastuzumab，Category 2A / Useful；與SCN-070 Neratinib ± Fulvestrant（2B）分列。",
     "nccnP": "p97",
     "gap": "完全未給付",
-    "nhiCond": "未見Fulvestrant + Neratinib + Trastuzumab之HER2 activating mutation乳癌給付。",
-    "nhiP": "現行第9節未列Neratinib HER2 mutation方案",
-    "gapNote": "未見Fulvestrant + Neratinib + Trastuzumab之HER2 activating mutation乳癌給付。（V78給付判定延用；待最新全文複核）",
+    "nhiCond": "115.11.23第9節全文未列Neratinib之給付規定；未確認本治療方案有健保給付途徑。",
+    "nhiP": "第9節全文成分檢索（115.11.23）",
+    "gapNote": "115.11.23第9節全文未列Neratinib之給付規定；未確認本治療方案有健保給付途徑。",
     "fda": 2025,
     "nhiDate": "—",
     "sid": "SCN-068",
     "pref": "Useful in certain circumstances",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Repotrectinib — NTRK fusion 第一線特定情境",
@@ -6347,18 +6347,18 @@ var D=[
     "gap": "完全未給付",
     "nhiCond": "現行9.131給付為ROS1陽性NSCLC後線，未涵蓋NTRK融合乳癌。",
     "nhiP": "9.131 Repotrectinib",
-    "gapNote": "現行9.131給付為ROS1陽性NSCLC後線，未涵蓋NTRK融合乳癌。（V78給付判定延用；待最新全文複核）",
+    "gapNote": "現行9.131給付為ROS1陽性NSCLC後線，未涵蓋NTRK融合乳癌。",
     "fda": 2023,
     "nhiDate": "115/02/01",
     "sid": "SCN-069",
     "pref": "Useful in certain circumstances",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "biomarker": "NTRK1/2/3 gene fusion",
     "setting": "Locally advanced / metastatic biomarker-directed therapy",
     "line": "第一線特定情境",
     "eligibility": "NTRK1/2/3 gene fusion；locally advanced / metastatic，或手術切除可能造成嚴重 morbidity；既往治療後進展或無滿意替代治療。NCCN 特別註明第一線 recommendation 為 Category 2B。",
     "regimen": "Repotrectinib",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "n": "Neratinib ± Fulvestrant — HER2 activating mutation 後線",
@@ -6371,18 +6371,18 @@ var D=[
     "ctx": "HER2 (ERBB2) activating mutation 之 Stage IV 乳癌；Neratinib ± Fulvestrant 為 Category 2B / Useful。",
     "nccnP": "p97",
     "gap": "完全未給付",
-    "nhiCond": "未見Neratinib ± Fulvestrant之HER2 activating mutation乳癌給付。",
-    "nhiP": "現行第9節未列Neratinib HER2 mutation方案",
-    "gapNote": "未見Neratinib ± Fulvestrant之HER2 activating mutation乳癌給付。（V78給付判定延用；待最新全文複核）",
+    "nhiCond": "115.11.23第9節全文未列Neratinib之給付規定；未確認本治療方案有健保給付途徑。",
+    "nhiP": "第9節全文成分檢索（115.11.23）",
+    "gapNote": "115.11.23第9節全文未列Neratinib之給付規定；未確認本治療方案有健保給付途徑。",
     "sid": "SCN-070",
     "pref": "Useful in certain circumstances",
-    "nhiUrl": "https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf",
+    "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "biomarker": "HER2 (ERBB2) activating mutation",
     "setting": "Stage IV (M1) biomarker-directed therapy",
     "line": "後線／特定情況",
     "eligibility": "HER2 activating mutation；若為 ER+/HER2−，NCCN 該 biomarker row 另列先前已接受 CDK4/6 inhibitor therapy 的背景。",
     "regimen": "Neratinib ± Fulvestrant",
-    "review": "V78給付判定延用，尚待115.11.23全文逐筆核對"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "sid": "SCN-071",
@@ -6396,9 +6396,9 @@ var D=[
     "ctx": "PD-L1 CPS ≥10；不限gBRCA狀態。",
     "nccnP": "p92",
     "gap": "完全未給付",
-    "nhiCond": "115.9.22給付規定未辨識對應情境；待最新全文複核",
-    "nhiP": "第9節（暫估）",
-    "gapNote": "115.9.22給付規定未辨識對應情境；待最新全文複核",
+    "nhiCond": "SG限既往至少兩次全身性治療失敗（其中一次治療晚期），pembrolizumab乳癌條款限特定早期TNBC，無此第一線組合。",
+    "nhiP": "9.106(1)、9.69",
+    "gapNote": "SG限既往至少兩次全身性治療失敗（其中一次治療晚期），pembrolizumab乳癌條款限特定早期TNBC，無此第一線組合。",
     "nhiDate": "—",
     "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "fda": "—",
@@ -6406,7 +6406,7 @@ var D=[
     "regimen": "Sacituzumab govitecan + Pembrolizumab",
     "line": "第一線",
     "biomarker": "PD-L1 CPS ≥10",
-    "review": "新增情境；給付暫估、TFDA待查"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "sid": "SCN-072",
@@ -6420,9 +6420,9 @@ var D=[
     "ctx": "PD-L1 CPS <10 或不適合免疫治療，且無gBRCA1/2致病變異。",
     "nccnP": "p92",
     "gap": "完全未給付",
-    "nhiCond": "115.9.22給付規定未辨識對應情境；待最新全文複核",
-    "nhiP": "第9節（暫估）",
-    "gapNote": "115.9.22給付規定未辨識對應情境；待最新全文複核",
+    "nhiCond": "SG限既往至少兩次全身性治療失敗，其中一次為晚期治療，無第一線給付。",
+    "nhiP": "9.106(1)",
+    "gapNote": "SG限既往至少兩次全身性治療失敗，其中一次為晚期治療，無第一線給付。",
     "nhiDate": "—",
     "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "fda": "—",
@@ -6430,7 +6430,7 @@ var D=[
     "regimen": "Sacituzumab govitecan",
     "line": "第一線",
     "biomarker": "",
-    "review": "新增情境；給付暫估、TFDA待查"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "sid": "SCN-073",
@@ -6444,9 +6444,9 @@ var D=[
     "ctx": "PD-L1 CPS <10 或不適合免疫治療，且無gBRCA1/2致病變異。",
     "nccnP": "p92",
     "gap": "完全未給付",
-    "nhiCond": "115.9.22給付規定未辨識對應情境；待最新全文複核",
-    "nhiP": "第9節（暫估）",
-    "gapNote": "115.9.22給付規定未辨識對應情境；待最新全文複核",
+    "nhiCond": "115.11.23第9節全文未列Datopotamab deruxtecan之給付規定；未確認本治療方案有健保給付途徑。",
+    "nhiP": "第9節全文成分檢索（115.11.23）",
+    "gapNote": "115.11.23第9節全文未列Datopotamab deruxtecan之給付規定；未確認本治療方案有健保給付途徑。",
     "nhiDate": "—",
     "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "fda": "—",
@@ -6454,7 +6454,7 @@ var D=[
     "regimen": "Datopotamab deruxtecan",
     "line": "第一線",
     "biomarker": "",
-    "review": "新增情境；給付暫估、TFDA待查"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "sid": "SCN-074",
@@ -6468,9 +6468,9 @@ var D=[
     "ctx": "ESR1 變異；至少一線轉移性內分泌療法與CDK4/6抑制劑後進展。",
     "nccnP": "p95",
     "gap": "完全未給付",
-    "nhiCond": "115.9.22給付規定未辨識對應情境；待最新全文複核",
-    "nhiP": "第9節（暫估）",
-    "gapNote": "115.9.22給付規定未辨識對應情境；待最新全文複核",
+    "nhiCond": "115.11.23第9節全文未列Vepdegestrant之給付規定；未確認本治療方案有健保給付途徑。",
+    "nhiP": "第9節全文成分檢索（115.11.23）",
+    "gapNote": "115.11.23第9節全文未列Vepdegestrant之給付規定；未確認本治療方案有健保給付途徑。",
     "nhiDate": "—",
     "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "fda": "—",
@@ -6478,7 +6478,7 @@ var D=[
     "regimen": "Vepdegestrant",
     "line": "後續線",
     "biomarker": "ESR1 mutation",
-    "review": "新增情境；給付暫估、TFDA待查"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "sid": "SCN-075",
@@ -6492,9 +6492,9 @@ var D=[
     "ctx": "無PIK3CA變異；至少一線內分泌療法後進展。",
     "nccnP": "p88",
     "gap": "完全未給付",
-    "nhiCond": "115.9.22給付規定未辨識對應情境；待最新全文複核",
-    "nhiP": "第9節（暫估）",
-    "gapNote": "115.9.22給付規定未辨識對應情境；待最新全文複核",
+    "nhiCond": "115.11.23第9節全文未列Gedatolisib之給付規定；未確認本治療方案有健保給付途徑。",
+    "nhiP": "第9節全文成分檢索（115.11.23）",
+    "gapNote": "115.11.23第9節全文未列Gedatolisib之給付規定；未確認本治療方案有健保給付途徑。",
     "nhiDate": "—",
     "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "fda": "—",
@@ -6502,7 +6502,7 @@ var D=[
     "regimen": "Gedatolisib + Fulvestrant ± Palbociclib",
     "line": "後續線",
     "biomarker": "",
-    "review": "新增情境；給付暫估、TFDA待查"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "sid": "SCN-076",
@@ -6516,9 +6516,9 @@ var D=[
     "ctx": "AI+CDK4/6i至少6個月，未有影像進展而發現ESR1變異；無進展症狀不建議例行檢測。",
     "nccnP": "p88–89、p95",
     "gap": "完全未給付",
-    "nhiCond": "115.9.22給付規定未辨識對應情境；待最新全文複核",
-    "nhiP": "第9節（暫估）",
-    "gapNote": "115.9.22給付規定未辨識對應情境；待最新全文複核",
+    "nhiCond": "115.11.23第9節全文未列Camizestrant之給付規定；未確認本治療方案有健保給付途徑。",
+    "nhiP": "第9節全文成分檢索（115.11.23）",
+    "gapNote": "115.11.23第9節全文未列Camizestrant之給付規定；未確認本治療方案有健保給付途徑。",
     "nhiDate": "—",
     "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "fda": "—",
@@ -6526,7 +6526,7 @@ var D=[
     "regimen": "Camizestrant + 原 CDK4/6 抑制劑",
     "line": "第一線治療轉換",
     "biomarker": "ESR1 mutation",
-    "review": "新增情境；給付暫估、TFDA待查"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "sid": "SCN-077",
@@ -6540,9 +6540,9 @@ var D=[
     "ctx": "HER2陽性高風險術前治療。",
     "nccnP": "p74",
     "gap": "完全未給付",
-    "nhiCond": "115.9.22給付規定未辨識對應情境；待最新全文複核",
-    "nhiP": "第9節（暫估）",
-    "gapNote": "115.9.22給付規定未辨識對應情境；待最新全文複核",
+    "nhiCond": "T-DXd限指定轉移性單藥情境，無早期術前接續THP給付。",
+    "nhiP": "9.115、9.70",
+    "gapNote": "T-DXd限指定轉移性單藥情境，無早期術前接續THP給付。",
     "nhiDate": "—",
     "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "fda": "—",
@@ -6550,7 +6550,7 @@ var D=[
     "regimen": "T-DXd 接續或前接 THP",
     "line": "術前治療",
     "biomarker": "",
-    "review": "新增情境；給付暫估、TFDA待查"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "sid": "SCN-078",
@@ -6564,9 +6564,9 @@ var D=[
     "ctx": "HER2陽性晚期第一線；v9改列Preferred。",
     "nccnP": "p93",
     "gap": "完全未給付",
-    "nhiCond": "115.9.22給付規定未辨識對應情境；待最新全文複核",
-    "nhiP": "第9節（暫估）",
-    "gapNote": "115.9.22給付規定未辨識對應情境；待最新全文複核",
+    "nhiCond": "T-DXd限指定轉移性單藥，pertuzumab第一線給付搭配trastuzumab及docetaxel，無此組合。",
+    "nhiP": "9.115、9.70",
+    "gapNote": "T-DXd限指定轉移性單藥，pertuzumab第一線給付搭配trastuzumab及docetaxel，無此組合。",
     "nhiDate": "—",
     "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "fda": "—",
@@ -6574,7 +6574,7 @@ var D=[
     "regimen": "T-DXd + Pertuzumab",
     "line": "第一線",
     "biomarker": "",
-    "review": "新增情境；給付暫估、TFDA待查"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "sid": "SCN-079",
@@ -6588,9 +6588,9 @@ var D=[
     "ctx": "HER2活化變異之HER2陰性乳癌；HR陽性者先前CDK4/6i治療。",
     "nccnP": "p97",
     "gap": "完全未給付",
-    "nhiCond": "115.9.22給付規定未辨識對應情境；待最新全文複核",
-    "nhiP": "第9節（暫估）",
-    "gapNote": "115.9.22給付規定未辨識對應情境；待最新全文複核",
+    "nhiCond": "115.11.23第9節全文未列Tucatinib之給付規定；未確認本治療方案有健保給付途徑。",
+    "nhiP": "第9節全文成分檢索（115.11.23）",
+    "gapNote": "115.11.23第9節全文未列Tucatinib之給付規定；未確認本治療方案有健保給付途徑。",
     "nhiDate": "—",
     "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "fda": "—",
@@ -6598,7 +6598,7 @@ var D=[
     "regimen": "Tucatinib + Trastuzumab ± Fulvestrant",
     "line": "後續線",
     "biomarker": "HER2 activating mutation",
-    "review": "新增情境；給付暫估、TFDA待查"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "sid": "SCN-080",
@@ -6612,9 +6612,9 @@ var D=[
     "ctx": "停經前高復發風險，符合lidERA條件且無法耐受標準內分泌療法時考慮；不得取代適用CDK4/6i。",
     "nccnP": "p67",
     "gap": "完全未給付",
-    "nhiCond": "115.9.22給付規定未辨識對應情境；待最新全文複核",
-    "nhiP": "第9節（暫估）",
-    "gapNote": "115.9.22給付規定未辨識對應情境；待最新全文複核",
+    "nhiCond": "115.11.23第9節全文未列Giredestrant之給付規定；未確認本治療方案有健保給付途徑。",
+    "nhiP": "第9節全文成分檢索（115.11.23）",
+    "gapNote": "115.11.23第9節全文未列Giredestrant之給付規定；未確認本治療方案有健保給付途徑。",
     "nhiDate": "—",
     "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "fda": "—",
@@ -6622,7 +6622,7 @@ var D=[
     "regimen": "Giredestrant + 卵巢功能抑制／去勢",
     "line": "輔助治療",
     "biomarker": "",
-    "review": "新增情境；給付暫估、TFDA待查"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "sid": "SCN-081",
@@ -6636,9 +6636,9 @@ var D=[
     "ctx": "高復發風險停經後；依lidERA條件，追蹤期尚短。",
     "nccnP": "p68",
     "gap": "完全未給付",
-    "nhiCond": "115.9.22給付規定未辨識對應情境；待最新全文複核",
-    "nhiP": "第9節（暫估）",
-    "gapNote": "115.9.22給付規定未辨識對應情境；待最新全文複核",
+    "nhiCond": "115.11.23第9節全文未列Giredestrant之給付規定；未確認本治療方案有健保給付途徑。",
+    "nhiP": "第9節全文成分檢索（115.11.23）",
+    "gapNote": "115.11.23第9節全文未列Giredestrant之給付規定；未確認本治療方案有健保給付途徑。",
     "nhiDate": "—",
     "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "fda": "—",
@@ -6646,7 +6646,7 @@ var D=[
     "regimen": "Giredestrant",
     "line": "輔助治療",
     "biomarker": "",
-    "review": "新增情境；給付暫估、TFDA待查"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "sid": "SCN-082",
@@ -6660,9 +6660,9 @@ var D=[
     "ctx": "ESR1變異；AI合併CDK4/6i期間或之後進展。",
     "nccnP": "p95",
     "gap": "完全未給付",
-    "nhiCond": "115.9.22給付規定未辨識對應情境；待最新全文複核",
-    "nhiP": "第9節（暫估）",
-    "gapNote": "115.9.22給付規定未辨識對應情境；待最新全文複核",
+    "nhiCond": "115.11.23第9節全文未列Giredestrant之給付規定；未確認本治療方案有健保給付途徑。",
+    "nhiP": "第9節全文成分檢索（115.11.23）",
+    "gapNote": "115.11.23第9節全文未列Giredestrant之給付規定；未確認本治療方案有健保給付途徑。",
     "nhiDate": "—",
     "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "fda": "—",
@@ -6670,7 +6670,7 @@ var D=[
     "regimen": "Giredestrant + Everolimus",
     "line": "後續線",
     "biomarker": "ESR1 mutation",
-    "review": "新增情境；給付暫估、TFDA待查"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "sid": "SCN-083",
@@ -6684,9 +6684,9 @@ var D=[
     "ctx": "第一線後維持治療。",
     "nccnP": "p93",
     "gap": "完全未給付",
-    "nhiCond": "115.9.22給付規定未辨識對應情境；待最新全文複核",
-    "nhiP": "第9節（暫估）",
-    "gapNote": "115.9.22給付規定未辨識對應情境；待最新全文複核",
+    "nhiCond": "115.11.23第9節全文未列Tucatinib之給付規定；未確認本治療方案有健保給付途徑。",
+    "nhiP": "第9節全文成分檢索（115.11.23）",
+    "gapNote": "115.11.23第9節全文未列Tucatinib之給付規定；未確認本治療方案有健保給付途徑。",
     "nhiDate": "—",
     "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "fda": "—",
@@ -6694,7 +6694,7 @@ var D=[
     "regimen": "Tucatinib + Pertuzumab + Trastuzumab",
     "line": "第一線後維持",
     "biomarker": "",
-    "review": "新增情境；給付暫估、TFDA待查"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "sid": "SCN-084",
@@ -6708,9 +6708,9 @@ var D=[
     "ctx": "ESR1變異；AI治療期間或之後進展，先前可有或無CDK4/6i。",
     "nccnP": "p95",
     "gap": "完全未給付",
-    "nhiCond": "115.9.22給付規定未辨識對應情境；待最新全文複核",
-    "nhiP": "第9節（暫估）",
-    "gapNote": "115.9.22給付規定未辨識對應情境；待最新全文複核",
+    "nhiCond": "115.11.23第9節全文未列Imlunestrant之給付規定；未確認本治療方案有健保給付途徑。",
+    "nhiP": "第9節全文成分檢索（115.11.23）",
+    "gapNote": "115.11.23第9節全文未列Imlunestrant之給付規定；未確認本治療方案有健保給付途徑。",
     "nhiDate": "—",
     "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "fda": "—",
@@ -6718,7 +6718,7 @@ var D=[
     "regimen": "Imlunestrant",
     "line": "後續線",
     "biomarker": "ESR1 mutation",
-    "review": "新增情境；給付暫估、TFDA待查"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "sid": "SCN-085",
@@ -6732,9 +6732,9 @@ var D=[
     "ctx": "第一線後維持治療。",
     "nccnP": "p93",
     "gap": "部分給付",
-    "nhiCond": "依9.70既有第一線P+T給付條件及總療程上限暫估；待最新全文複核。",
-    "nhiP": "第9節（暫估）",
-    "gapNote": "依9.70既有第一線P+T給付條件及總療程上限暫估；待最新全文複核。",
+    "nhiCond": "限符合docetaxel+pertuzumab+trastuzumab第一線給付條件者，P+T與皮下複方合計上限18個月；期滿未惡化可再申請trastuzumab，不代表無期限P+T維持。",
+    "nhiP": "9.70(2)、9.18(2)(4)",
+    "gapNote": "限符合docetaxel+pertuzumab+trastuzumab第一線給付條件者，P+T與皮下複方合計上限18個月；期滿未惡化可再申請trastuzumab，不代表無期限P+T維持。",
     "nhiDate": "—",
     "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "fda": "—",
@@ -6742,7 +6742,7 @@ var D=[
     "regimen": "Pertuzumab + Trastuzumab",
     "line": "第一線後維持",
     "biomarker": "",
-    "review": "新增情境；給付暫估、TFDA待查"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   },
   {
     "sid": "SCN-086",
@@ -6755,10 +6755,10 @@ var D=[
     "cat": "Category 2A",
     "ctx": "HR陽性、HER2陽性第一線後維持。",
     "nccnP": "p93",
-    "gap": "部分給付",
-    "nhiCond": "部分內分泌及HER2標靶用途有既有給付路徑；完整合併療法尚待核對，暫估。",
-    "nhiP": "第9節（暫估）",
-    "gapNote": "部分內分泌及HER2標靶用途有既有給付路徑；完整合併療法尚待核對，暫估。",
+    "gap": "完全未給付",
+    "nhiCond": "9.72的palbociclib限HER2陰性；9.18及9.70未明列此HR+/HER2+內分泌合併抗HER2維持方案之給付途徑，單一成分給付不等於組合給付。",
+    "nhiP": "9.72、9.18、9.70",
+    "gapNote": "9.72的palbociclib限HER2陰性；9.18及9.70未明列此HR+/HER2+內分泌合併抗HER2維持方案之給付途徑，單一成分給付不等於組合給付。",
     "nhiDate": "—",
     "nhiUrl": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
     "fda": "—",
@@ -6766,7 +6766,7 @@ var D=[
     "regimen": "AI ± Palbociclib + Trastuzumab ± Pertuzumab",
     "line": "第一線後維持",
     "biomarker": "",
-    "review": "新增情境；給付暫估、TFDA待查"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
   }
 ];
 
