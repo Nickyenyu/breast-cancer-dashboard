@@ -3667,18 +3667,7 @@ if(new URLSearchParams(location.search).get('compact')==='1'){
         <div class="text-xs font-bold text-slate-400 tracking-wide uppercase border-b border-slate-800 pb-2" id="radarChartTitle">台灣 RWD 確診期別分布</div>
         <div id="radarChartWrap" class="relative major-chart-wrap w-full"><canvas id="stageRadarChart"></canvas></div>
         <div id="idfsBarWrap" class="hidden relative major-chart-wrap w-full"><canvas id="idfsBarChart"></canvas></div>
-        <div id="trialDesignTable" class="hidden major-chart-wrap overflow-y-auto rounded-lg border border-slate-800 bg-slate-950/40 p-2">
-          <table class="dark-tbl">
-            <thead><tr><th>項目</th><th>monarchE</th><th>NATALEE</th></tr></thead>
-            <tbody>
-              <tr><td>主要藥物</td><td>Abemaciclib</td><td>Ribociclib</td></tr>
-              <tr><td>研究療程</td><td>CDK4/6i 2 年</td><td>CDK4/6i 3 年</td></tr>
-              <tr><td>主要結果指標</td><td>iDFS</td><td>iDFS</td></tr>
-              <tr><td>對照方式</td><td>同試驗內 ET 對照</td><td>同試驗內 NSAI 對照</td></tr>
-              <tr><td>解讀原則</td><td colspan="2" class="text-slate-300">僅做各試驗內比較；不同收案條件與追蹤期間不可直接跨試驗排序。</td></tr>
-            </tbody>
-          </table>
-        </div>
+        <div id="trialDesignTable" class="hidden" hidden aria-hidden="true"></div>
         <div class="text-center text-[10px] text-slate-400">
           <div class="flex flex-wrap justify-center gap-3" id="radarLegend">
             <span class="text-purple-300 font-semibold">■ 台灣 RWD（AJCC cStage）</span>
@@ -3690,10 +3679,10 @@ if(new URLSearchParams(location.search).get('compact')==='1'){
     <aside id="internationalBenchmarkCard" class="international-reference-card" aria-live="polite">
       <h3 id="internationalBenchmarkTitle">國際臨床參照</h3>
       <p id="internationalBenchmarkText">本模式的國際參照內容將依結果指標分開呈現，不將不同資料來源或不同終點直接換算。</p>
-      <span id="internationalBenchmarkStatus" class="reference-tag">待資料核對</span>
+      <span id="internationalBenchmarkStatus" class="reference-tag">依台灣資料來源及研究限制判讀</span>
     </aside>
 
-    <div id="idfsDetailPanel" class="hidden bg-slate-950/40 border border-cyan-900/50 rounded-xl p-5 space-y-4">
+    <section class="bg-white border border-slate-200 rounded-xl p-5 my-4" data-tab-page="overview"><h3 class="font-bold text-slate-800">診斷年代存活比較｜2011–2015 與 2016–2020</h3><p class="text-xs text-slate-600 mt-2">研究稿 v4 表2、表3及圖2採 TCR–NHIRD 連結世代、Kaplan–Meier 法比較整體存活率、侵襲性無病存活率及首次復發後存活率。研究倫理及公開展示授權尚待確認，暫不公開未發表的年代分層數值。</p></section><div id="idfsDetailPanel" class="hidden bg-slate-950/40 border border-cyan-900/50 rounded-xl p-5 space-y-4">
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 border-b border-slate-800 pb-3">
         <div>
           <div class="text-xs font-bold text-cyan-300">📋 五年 iDFS 年齡分層矩陣</div>
@@ -3771,7 +3760,7 @@ if(new URLSearchParams(location.search).get('compact')==='1'){
             </ul>
           </article>
         </div>
-        <div class="prognosis-source-note"><strong>資料與定義：</strong>本區使用台灣癌症登記 2011–2020 年乳癌個案資料，由台灣乳房醫學會協助擷取後進行 cStage／pStage 分層分析。整體 TCR 公開 1–5 年相對存活率採另一套 2019–2023 新發個案統計（追蹤至 2024），兩者不得混用。</div>
+        <div class="prognosis-source-note"><strong>資料與定義：</strong>本區使用台灣癌症登記 2011–2020 年乳癌個案資料，依研究稿v4，為衛生福利資料科學中心（健康資料加值應用中心）TCR與NHIRD連結資料之去識別化彙整結果，進行 cStage／pStage 分層分析。整體 TCR 公開 1–5 年相對存活率採另一套 2019–2023 新發個案統計（追蹤至 2024），兩者不得混用。</div>
       </section>
 
       <section id="prognosis-panel-subtype" class="prognosis-panel" role="tabpanel" aria-labelledby="prognosis-tab-subtype" data-prognosis-panel="subtype" hidden>
@@ -3957,8 +3946,8 @@ if(new URLSearchParams(location.search).get('compact')==='1'){
           <section class="ingredients-dashboard-section ingredient-order-audit" aria-labelledby="ingredientAuditHeading">
             <div class="ingredients-section-heading"><div><h5 id="ingredientAuditHeading">台灣藥證資料盤點 <span class="section-inline-note">成分／產品層級資料摘要</span></h5></div></div>
             <div class="ingredient-audit-grid">
-              <article class="ingredient-audit-card"><strong>52 / 59 種</strong><h6>V78 已查得台灣藥證紀錄</h6><p>成分／產品層級；不等同所有乳癌治療情境皆屬台灣核准適應症。</p></article>
-              <article class="ingredient-audit-card"><strong>3 / 59 種</strong><h6>V78 公開資料未查得；另4種新增待查</h6><ul><li>Elacestrant</li><li>Imlunestrant</li><li>Margetuximab</li></ul></article>
+              <article class="ingredient-audit-card"><strong>53 / 59 種</strong><h6>曾查得台灣藥證紀錄（含已註銷品項）</h6><p>成分／產品層級；不等同所有乳癌治療情境皆屬台灣核准適應症。</p></article>
+              <article class="ingredient-audit-card"><strong>2 / 59 種</strong><h6>依2026/12/8論文盤點未查得；另4種新增待查</h6><ul><li>Elacestrant</li><li>Margetuximab</li><li>新增待查：Giredestrant、Camizestrant、Gedatolisib、Vepdegestrant</li></ul></article>
 
             </div>
           </section>
@@ -3975,12 +3964,12 @@ if(new URLSearchParams(location.search).get('compact')==='1'){
             <div class="ingredient-stage-grid">
               <div class="ingredient-stage-kpi-stack">
                 <button type="button" class="ingredient-stage-card" data-ingredient-list="early" data-no-ingredient-popover="true"><span class="subgroup-title"><span class="subgroup-name">早期乳癌藥物至少部分納入率</span></span><strong class="stage-rate" id="ingredientEarlyRate">--</strong><p id="ingredientEarlyCount">計算中…</p><div class="ingredient-stage-progress" aria-hidden="true"><span id="ingredientEarlyBar" style="width:0"></span></div></button>
-                <div class="ingredient-stage-summary is-early">早期乳癌藥物共25種，其中21種至少部分納入健保，至少部分納入率84.6%。</div>
+                <div class="ingredient-stage-summary is-early">早期乳癌藥物共26種，其中22種至少部分納入健保，至少部分納入率84.6%。</div>
                 <details class="definition-disclosure ingredient-stage-definition"><summary>計算方式與臨床定義</summary><div class="definition-disclosure-body"><p><strong>計算公式：</strong>22 ÷ 26 × 100% = <strong>84.6%</strong></p><p>26 種＝NCCN v10.2026 早期乳癌去重後藥物／成分總數；22 種＝其中至少有一個早期 NCCN 用途獲健保完整或部分涵蓋之成分數。</p></div></details>
               </div>
               <div class="ingredient-stage-kpi-stack">
                 <button type="button" class="ingredient-stage-card is-metastatic" data-ingredient-list="metastatic" data-no-ingredient-popover="true"><span class="subgroup-title"><span class="subgroup-name">轉移性乳癌藥物至少部分納入率</span></span><strong class="stage-rate" id="ingredientMetRate">--</strong><p id="ingredientMetCount">計算中…</p><div class="ingredient-stage-progress" aria-hidden="true"><span id="ingredientMetBar" style="width:0"></span></div></button>
-                <div class="ingredient-stage-summary is-metastatic">轉移性乳癌藥物共50種，其中34種至少部分納入健保，至少部分納入率63.0%。</div>
+                <div class="ingredient-stage-summary is-metastatic">轉移性乳癌藥物共54種，其中34種至少部分納入健保，至少部分納入率63.0%。</div>
                 <details class="definition-disclosure ingredient-stage-definition"><summary>計算方式與臨床定義</summary><div class="definition-disclosure-body"><p><strong>計算公式：</strong>34 ÷ 54 × 100% = <strong>63.0%</strong></p><p>54 種＝NCCN v10.2026 轉移性乳癌去重後藥物／成分總數；34 種＝其中至少有一個轉移性 NCCN 用途獲健保完整或部分涵蓋之成分數。</p></div></details>
               </div>
             </div>
@@ -3998,7 +3987,7 @@ if(new URLSearchParams(location.search).get('compact')==='1'){
         </h4>
         <div id="activeIngredientsExplanation" class="text-[11px] text-slate-600 leading-relaxed space-y-2 mt-2">
           <p><strong>統計單位：</strong>本清單的 <strong>59 種</strong>是依 NCCN Breast Cancer v10.2026 治療建議所涉及的<strong>獨立活性成分去重後之藥物工具數</strong>，不是 59 個治療情境。同一成分即使出現在不同分期、不同線位、不同 Biomarker 或不同合併方案，於此處仍只計 1 種。請與本專案 <strong>88 筆臨床決策情境</strong>分開判讀：88 筆為情境層級，59 種為藥物／成分層級。第五步交叉核對顯示 51/59 可直接映射至情境母表，另 8/59 未以獨立情境名稱明列。</p>
-          <p><strong>資料版本：</strong>NCCN Breast Cancer v10.2026；健保第九節115.11.23（含115/12/1生效條文）；8筆第五節／一般品項仍待交叉驗證；TFDA舊資料2026-09-11，新增適應症待查。</p>
+          <p><strong>資料版本：</strong>NCCN Breast Cancer v10.2026；健保第九節115.11.23（含115/12/1生效條文）；8筆第五節／一般品項仍待交叉驗證；TFDA：既有資料及論文v4（2026/12/8盤點）；新增成分與適應症待查。</p>
         </div>
         <details class="policy-usage-note">
           <summary>資料判讀與使用說明</summary>
@@ -4054,7 +4043,7 @@ if(new URLSearchParams(location.search).get('compact')==='1'){
       </summary>
       <div class="p-4 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3 border-t border-slate-200"><div class="border border-slate-200 rounded-lg p-3 bg-white">
           <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
-            <div><div class="font-bold text-slate-900">Goserelin</div><div class="text-[10px] text-slate-400 mt-1">NCCN 主要來源：p66</div></div>
+            <div><div class="font-bold text-slate-900">Goserelin</div><div class="text-[10px] text-amber-700 mt-1">Zoladex 3.6 mg 2026/10/7藥證註銷；依學會資訊12/31後停止申報（正式停止支付日待核）。</div><div class="text-[10px] text-slate-400 mt-1">NCCN 主要來源：p66</div></div>
             <span class="inline-flex self-start px-2 py-1 rounded-md border text-[9.5px] font-bold bg-emerald-50 text-emerald-700 border-emerald-200">至少有一項健保涵蓋</span>
           </div>
         </div><div class="border border-slate-200 rounded-lg p-3 bg-white">
@@ -4127,7 +4116,7 @@ if(new URLSearchParams(location.search).get('compact')==='1'){
           </div>
         </div><div class="border border-slate-200 rounded-lg p-3 bg-white">
           <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
-            <div><div class="font-bold text-slate-900">Imlunestrant</div><div class="text-[10px] text-slate-500 mt-0.5">TFDA查核：Imlunestrant公開藥證資料未查得；Abemaciclib已有台灣藥證</div><div class="text-[10px] text-slate-400 mt-1">NCCN 主要來源：p88（+Abemaciclib）; p95（單藥）</div></div>
+            <div><div class="font-bold text-slate-900">Imlunestrant</div><div class="text-[10px] text-slate-500 mt-0.5">TFDA：盈乳樂，衛部藥輸字第029131號，2026/5/15發證；合併仿單另核</div><div class="text-[10px] text-slate-400 mt-1">NCCN 主要來源：p88（+Abemaciclib）; p95（單藥）</div></div>
             <span class="inline-flex self-start px-2 py-1 rounded-md border text-[9.5px] font-bold bg-slate-100 text-slate-600 border-slate-200">尚未納入健保給付</span>
           </div>
         </div><div class="border border-slate-200 rounded-lg p-3 bg-white"><div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2"><div><div class="font-bold text-slate-900">Giredestrant</div><div class="text-[10px] text-slate-500 mt-0.5">TFDA查核：待查核</div><div class="text-[10px] text-slate-400 mt-1">NCCN 主要來源：p67–68（輔助）；p95（轉移）</div></div><span class="inline-flex self-start px-2 py-1 rounded-md border text-[9.5px] font-bold bg-slate-100 text-slate-600 border-slate-200">尚未納入健保給付</span></div></div><div class="border border-slate-200 rounded-lg p-3 bg-white"><div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2"><div><div class="font-bold text-slate-900">Vepdegestrant</div><div class="text-[10px] text-slate-500 mt-0.5">TFDA查核：待查核</div><div class="text-[10px] text-slate-400 mt-1">NCCN 主要來源：p95（轉移）</div></div><span class="inline-flex self-start px-2 py-1 rounded-md border text-[9.5px] font-bold bg-slate-100 text-slate-600 border-slate-200">尚未納入健保給付</span></div></div><div class="border border-slate-200 rounded-lg p-3 bg-white"><div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2"><div><div class="font-bold text-slate-900">Camizestrant</div><div class="text-[10px] text-slate-500 mt-0.5">TFDA查核：待查核</div><div class="text-[10px] text-slate-400 mt-1">NCCN 主要來源：p88–89、p95（轉移）</div></div><span class="inline-flex self-start px-2 py-1 rounded-md border text-[9.5px] font-bold bg-slate-100 text-slate-600 border-slate-200">尚未納入健保給付</span></div></div></div>
@@ -4354,14 +4343,14 @@ if(new URLSearchParams(location.search).get('compact')==='1'){
           </div>
         </div></div>
     </details>
-      </div>
+      <details class="group bg-slate-50 border border-slate-200 rounded-xl overflow-hidden"><summary class="cursor-pointer select-none px-4 py-3 font-bold text-slate-800">v10.2026 新增成分｜4 種</summary><div class="p-4 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3"><div class="border border-slate-200 rounded-lg p-3 bg-white"><div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2"><div><div class="font-bold text-slate-900">Giredestrant</div><div class="text-[10px] text-slate-400 mt-1">NCCN 主要來源：p67、p68、p95</div></div><span class="inline-flex self-start px-2 py-1 rounded-md border text-[9.5px] font-bold">尚未納入</span></div></div><div class="border border-slate-200 rounded-lg p-3 bg-white"><div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2"><div><div class="font-bold text-slate-900">Camizestrant</div><div class="text-[10px] text-slate-400 mt-1">NCCN 主要來源：p95</div></div><span class="inline-flex self-start px-2 py-1 rounded-md border text-[9.5px] font-bold">尚未納入</span></div></div><div class="border border-slate-200 rounded-lg p-3 bg-white"><div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2"><div><div class="font-bold text-slate-900">Gedatolisib</div><div class="text-[10px] text-slate-400 mt-1">NCCN 主要來源：p95</div></div><span class="inline-flex self-start px-2 py-1 rounded-md border text-[9.5px] font-bold">尚未納入</span></div></div><div class="border border-slate-200 rounded-lg p-3 bg-white"><div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2"><div><div class="font-bold text-slate-900">Vepdegestrant</div><div class="text-[10px] text-slate-400 mt-1">NCCN 主要來源：p95</div></div><span class="inline-flex self-start px-2 py-1 rounded-md border text-[9.5px] font-bold">尚未納入</span></div></div></div></details></div>
     </div>
 
 </div>
 
     <!-- NCCN 59 種獨立活性成分 -->
     
-    <div id="guidelineUsageNote" data-treatment-view="scenario" class="policy-usage-body" data-tab-page="guidelines"><div><strong>情境層與藥物層是不同統計母體。</strong> 88 筆臨床情境以療法 × 分型 × Biomarker × 治療階段 × 線位 × 關鍵條件為決策單位；59 種則為 NCCN v10.2026 獨立活性成分去重清單。</div><div><strong>Evidence 與 Preference 分開判讀。</strong> Category 1／2A／2B 反映證據與專家共識；Preferred／Other Recommended／Useful in Certain Circumstances 反映 NCCN 推薦優先性。</div><div><strong>健保給付以特定臨床情境判讀。</strong> 同一藥物可能因分型、Biomarker、治療線別或合併方案不同而有不同給付結果；TFDA 查核基準日 2026-09-11。</div></div>
+    <div id="guidelineUsageNote" data-treatment-view="scenario" class="policy-usage-body" data-tab-page="guidelines"><div><strong>情境層與藥物層是不同統計母體。</strong> 88 筆臨床情境以療法 × 分型 × Biomarker × 治療階段 × 線位 × 關鍵條件為決策單位；59 種則為 NCCN v10.2026 獨立活性成分去重清單。</div><div><strong>Evidence 與 Preference 分開判讀。</strong> Category 1／2A／2B 反映證據與專家共識；Preferred／Other Recommended／Useful in Certain Circumstances 反映 NCCN 推薦優先性。</div><div><strong>健保給付以特定臨床情境判讀。</strong> 同一藥物可能因分型、Biomarker、治療線別或合併方案不同而有不同給付結果；TFDA：既有紀錄2026/9/11；論文v4盤點2026/12/8，新增成分仍待核對。</div></div>
 
     <!-- NCCN 臨床推薦情境分類清單 (共 88 筆) -->
     <div id="clinicalScenarioListSection" data-treatment-view="scenario" class="bg-amber-50/30 rounded-xl p-5 border border-amber-200/80 space-y-4 my-6 shadow-sm" data-tab-page="guidelines">
@@ -4526,7 +4515,7 @@ if(new URLSearchParams(location.search).get('compact')==='1'){
 
   <!-- TFDA audit banner -->
   <div id="tfdaAuditSection" class="bg-cyan-50 border border-cyan-200 rounded-xl p-4 text-[11px] text-cyan-950 leading-relaxed shadow-sm" data-tab-page="matrix">
-    <div class="font-bold text-sm mb-1.5 flex items-center gap-1.5"><i data-lucide="badge-check" class="w-4 h-4"></i> 台灣藥證查核原則｜2026-09-11</div>
+    <div class="font-bold text-sm mb-1.5 flex items-center gap-1.5"><i data-lucide="badge-check" class="w-4 h-4"></i> 台灣藥證查核原則｜2026-12-08 論文盤點（部分成分待查）</div>
     <p>主要查核來源為 TFDA「未註銷藥品許可證資料集」、藥證查詢系統及新成分新藥核准公開資料。<strong>藥證存在、特定 NCCN 情境是否屬台灣核准適應症、健保是否給付，是三個不同問題。</strong>本版已拆開呈現，不再以健保狀態反推台灣藥證。</p>
   </div>
 
@@ -4696,13 +4685,13 @@ if(new URLSearchParams(location.search).get('compact')==='1'){
     <p class="footer-title font-bold text-slate-700">研究限制與政策免責聲明</p>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-6 leading-relaxed">
       <div class="space-y-2">
-        <p>1. 本資料庫條目擷取自 <strong>NCCN 乳癌臨床實務指引 Clinical Practice Guidelines (Breast Cancer, v10.2026)</strong> 及健保署《藥物給付項目及支付標準》第九節（115.11.23更新版本，含115/12/1生效條文）。</p>
+        <p>1. 本資料庫條目擷取自 <strong>NCCN 乳癌臨床實務指引 Clinical Practice Guidelines (Breast Cancer, v10.2026)</strong> 及健保署《全民健康保險藥物給付項目及支付標準》之藥品給付規定第九節（115.11.23更新版本，含115/12/1生效條文）。</p>
         <p>2. 「台灣藥證 / 情境仿單」欄位以 TFDA 公開資料查核：先判斷成分／產品是否已有未註銷台灣藥證，再獨立註記該 NCCN 特定情境是否可直接視為台灣仿單適應症。美國 FDA 首次核准年份僅保留為次要歷史資訊，不作為台灣藥證判定。</p>
         <p>3. 「部分給付符合情境」採臨床情境層級審慎對位原則，客觀呈現健保給付精準化路徑上的優化方向，<strong>包含療程數限制情境</strong>。</p>
       </div>
       <div class="space-y-2">
         <p>4. 政策時間滯後論述引用自 PwC Taiwan 與 TSRAP 發布之新藥准入政策白皮書。</p>
-        <p>5. TCR／RWD 資料分流：整體乳癌 1–5 年相對存活率（97.5%、95.1%、92.7%、90.6%、88.9%）採 <strong>台灣癌症登記中心（TCR）108–112 年（2019–2023）新發個案存活率，追蹤至 113 年（2024）</strong>；本頁其他分層真實世界分析所標示之 <strong>N=85,657</strong> 為 2011–2020 臨床登錄資料，並非上述公開相對存活統計之樣本數。早期 CDK4/6 數據（iDFS）另來自 monarchE 與 NATALEE 試驗。</p>
+        <p>5. TCR／RWD 資料分流：整體乳癌 1–5 年相對存活率（97.5%、95.1%、92.7%、90.6%、88.9%）採 <strong>台灣癌症登記中心（TCR）108–112 年（2019–2023）新發個案存活率，追蹤至 113 年（2024）</strong>；本頁其他分層真實世界分析所標示之 <strong>N=85,657</strong> 為 2011–2020 臨床登錄資料，並非上述公開相對存活統計之樣本數。研究使用去識別化彙整結果，原始NHIRD資料不對外公開；IRB機構、核准編號、免除同意及公開展示授權尚待確認。</p><p>6. 年代分析為未校正的描述性Kaplan–Meier比較，未校正共病，亦未按實際藥物暴露或治療世代分層；兩世代追蹤長度不同，前導治療可能影響病理分期，第二原發癌事件日期缺漏亦可能造成五年iDFS偏差。不得將存活差異直接歸因於特定治療。</p>
       </div>
     </div>
     <div class="border-t border-slate-800 pt-4 text-center text-slate-500 font-mono text-[10px]">
@@ -4925,9 +4914,9 @@ var D=[
     "ctx": "停經前HR+早期乳癌之卵巢功能抑制（OFS）合併內分泌治療策略，與Tamoxifen單獨情境分列。",
     "nccnP": "p67",
     "gap": "部分給付",
-    "nhiCond": "早期須停經前、與tamoxifen合併、ER/PR強陽性、HER2陰性、淋巴結≤3、無法接受化療、事前審查；因此僅部分涵蓋廣義OFS情境。",
+    "nhiCond": "早期須停經前、與tamoxifen合併、ER/PR強陽性、HER2陰性、淋巴結≤3、無法接受化療、事前審查；因此僅部分涵蓋廣義OFS情境。 Zoladex 3.6 mg 藥證已於2026/10/7註銷；據學會提供資訊，2026/12/31後停止申報，正式品項截止日期待健保署確認。其他OFS成分之給付不因此變更。",
     "nhiP": "5.5.1 Gn-RH analogue",
-    "gapNote": "早期須停經前、與tamoxifen合併、ER/PR強陽性、HER2陰性、淋巴結≤3、無法接受化療、事前審查；因此僅部分涵蓋廣義OFS情境。（非第9節直接規範，現行品項待完整交叉驗證）",
+    "gapNote": "早期須停經前、與tamoxifen合併、ER/PR強陽性、HER2陰性、淋巴結≤3、無法接受化療、事前審查；因此僅部分涵蓋廣義OFS情境。 Zoladex 3.6 mg 藥證已於2026/10/7註銷；據學會提供資訊，2026/12/31後停止申報，正式品項截止日期待健保署確認。其他OFS成分之給付不因此變更。",
     "fda": 1989,
     "nhiDate": "—",
     "sid": "SCN-009",
@@ -5397,7 +5386,7 @@ var D=[
   },
   {
     "n": "Imlunestrant + Abemaciclib — 轉移性後線",
-    "tw": "Imlunestrant（TFDA公開藥證資料未查得）＋捷癌寧 (Verzenio)",
+    "tw": "盈乳樂 (Inluriyo)＋捷癌寧 (Verzenio)",
     "en": "Imlunestrant Met",
     "cls": "新型SERD",
     "sub": "HR+",
@@ -5417,7 +5406,10 @@ var D=[
     "biomarker": "ESR1 mutation",
     "regimen": "Imlunestrant + Abemaciclib",
     "line": "後續線",
-    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀",
+    "tfdaStatus": "已取得",
+    "tfdaPermit": "衛部藥輸字第029131號",
+    "tfdaLabel": "Imlunestrant單藥已核准；合併Abemaciclib適應症另行核對"
   },
   {
     "n": "Pembrolizumab — 早期 TNBC 術後延續治療",
@@ -6700,7 +6692,7 @@ var D=[
     "sid": "SCN-084",
     "n": "Imlunestrant — ESR1 變異",
     "en": "Imlunestrant — ESR1 變異",
-    "tw": "新版適應症／藥證待核對",
+    "tw": "盈乳樂 (Inluriyo)",
     "cls": "新型SERD",
     "sub": "HR+/HER2−",
     "stage": "轉移性",
@@ -6718,7 +6710,10 @@ var D=[
     "regimen": "Imlunestrant",
     "line": "後續線",
     "biomarker": "ESR1 mutation",
-    "review": "第9節115.11.23版本比對；以既有情境定義判讀"
+    "review": "第9節115.11.23版本比對；以既有情境定義判讀",
+    "tfdaStatus": "已取得",
+    "tfdaPermit": "衛部藥輸字第029131號",
+    "tfdaLabel": "2026/5/15核准；ER+/HER2−、ESR1突變，至少一線內分泌治療後進展之局部晚期或轉移性乳癌。"
   },
   {
     "sid": "SCN-085",
@@ -6772,8 +6767,8 @@ var D=[
 
 // ===== TFDA 台灣藥證稽核層（2026-09-11） =====
 // 原則：藥證存在、特定 NCCN 情境是否屬台灣仿單、健保給付三者分開判讀。
-var TFDA_COMPONENT_AUDIT = {"Anastrozole": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Estradiol": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Exemestane": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Fulvestrant": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Letrozole": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Megestrol acetate": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Tamoxifen": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Goserelin": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Leuprolide": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Triptorelin": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Abemaciclib": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Palbociclib": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Ribociclib": {"status": "已取得", "permit": "衛部藥輸字第027320號", "note": "擊癌利（Kisqali）；藥證已取得，早期輔助情境仍須依最新台灣仿單確認"}, "Alpelisib": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Capivasertib": {"status": "已取得", "permit": "衛部藥輸字第028821、028820號", "note": "泛抑癌（Truqap）；TFDA核准與fulvestrant併用治療HR+/HER2-且具PIK3CA/AKT1/PTEN變異之局部轉移性乳癌"}, "Everolimus": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Inavolisib": {"status": "已取得", "permit": "衛部藥輸字第028944-45號", "note": "癌妥飛（Itovebi）；2025年TFDA新成分新藥公開資料已列核准"}, "Elacestrant": {"status": "公開資料未查得", "permit": "—", "note": "截至2026-09-11，於TFDA公開未註銷藥證及新藥公開資料未查得可確認之台灣藥證；不推定為「審核中」"}, "Imlunestrant": {"status": "公開資料未查得", "permit": "—", "note": "截至2026-09-11，於TFDA公開未註銷藥證及新藥公開資料未查得可確認之台灣藥證；不推定為「審核中」"}, "Olaparib": {"status": "已取得", "permit": "衛部藥輸字第027445號", "note": "令癌莎（Lynparza）；藥證已取得；PALB2等特定NCCN情境須與台灣仿單分開判讀"}, "Talazoparib": {"status": "已取得", "permit": "衛部藥輸字第027801號", "note": "達勝癌（Talzenna）"}, "Lapatinib": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Margetuximab-cmkb": {"status": "公開資料未查得", "permit": "—", "note": "截至2026-09-11，於TFDA公開未註銷藥證及新藥公開資料未查得可確認之台灣藥證；不推定為「審核中」"}, "Neratinib": {"status": "已取得", "permit": "衛部藥輸字第027901號", "note": "賀儷安（Nerlynx）；台灣仿單包含HER2陽性早期強化輔助及特定轉移性乳癌；HER2體細胞突變情境需另判讀"}, "Pertuzumab": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Trastuzumab": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Tucatinib": {"status": "已取得", "permit": "衛部藥輸字第029081-82號", "note": "杜凱莎（Tukysa）；2026-04-29 TFDA新成分新藥公開資料已列核准"}, "Ado-trastuzumab emtansine": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Datopotamab deruxtecan-dlnk": {"status": "已取得", "permit": "衛部菌疫輸字第001302號", "note": "達卓優（Datroway）100 mg；TFDA藥證已取得。台灣核准乳癌適應症為無法切除或轉移性HR+/HER2−成人乳癌，且先前曾針對無法切除或轉移性疾病接受內分泌治療及化學治療。"}, "Fam-trastuzumab deruxtecan-nxki": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Sacituzumab govitecan": {"status": "已取得", "permit": "衛部菌疫輸字第001206號", "note": "拓達維（Trodelvy）；藥證已取得"}, "Dostarlimab-gxly": {"status": "已取得", "permit": "衛部菌疫輸字第001310號", "note": "健沛利（Jemperli）；2026-04-29 TFDA新成分新藥公開資料已列核准；乳癌MSI-H/dMMR情境需另核對台灣仿單"}, "Pembrolizumab": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Capecitabine": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Carboplatin": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Cisplatin": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Cyclophosphamide": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Docetaxel": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Doxorubicin": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Epirubicin": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Eribulin": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Fluorouracil": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Gemcitabine": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Ixabepilone": {"status": "已取得", "permit": "衛署藥輸字第025053號", "note": "易莎平（Ixempra）；台灣藥證適應症含與capecitabine併用之特定轉移性／局部轉移性乳癌"}, "Methotrexate": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Paclitaxel": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Vinorelbine": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Entrectinib": {"status": "已取得", "permit": "衛部藥輸字第027864/027865號", "note": "羅思克（Rozlytrek）；藥證已取得，NTRK乳癌使用仍依腫瘤泛癌別仿單條件判讀"}, "Erdafitinib": {"status": "已取得", "permit": "TFDA NCE：Balversa film-coated tablets", "note": "Balversa已列TFDA新成分新藥核准審查公開資料；乳癌並非因此自動成為台灣核准適應症"}, "Larotrectinib": {"status": "已取得", "permit": "衛部藥輸字第027746-027748號", "note": "維泰凱（Vitrakvi）；NTRK融合實體腫瘤條件依最新台灣仿單"}, "Repotrectinib": {"status": "已取得", "permit": "衛部藥輸字第028909號", "note": "歐格樂（Augtyro）；2025-12-15 TFDA新成分新藥公開資料已列核准；NTRK乳癌情境依最新台灣仿單"}, "Selpercatinib": {"status": "已取得", "permit": "衛部藥輸字第028331-32號", "note": "銳癌寧（RETSEVMO）；藥證已取得；RET融合乳癌情境需依最新台灣仿單確認"}, "Denosumab": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Pamidronate": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Zoledronic acid": {"status": "已取得", "permit": "台灣已有核准藥品品項", "note": "成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"}, "Giredestrant": {"status": "待查核", "permit": "—", "note": "新版成分台灣藥證尚待查核"}, "Vepdegestrant": {"status": "待查核", "permit": "—", "note": "新版成分台灣藥證尚待查核"}, "Camizestrant": {"status": "待查核", "permit": "—", "note": "新版成分台灣藥證尚待查核"}, "Gedatolisib": {"status": "待查核", "permit": "—", "note": "新版成分台灣藥證尚待查核"}};
-var TFDA_SCENARIO_AUDIT = {"Inavolisib 1L": {"status": "已取得", "permit": "衛部藥輸字第028944-45號", "label": "藥證已取得；三聯方案適用條件請依最新台灣仿單確認"}, "Capivasertib Met": {"status": "已取得", "permit": "衛部藥輸字第028821、028820號", "label": "台灣核准適應症與本列HR+/HER2-、PIK3CA/AKT1/PTEN變異晚期／轉移情境相符"}, "Elacestrant Met": {"status": "公開資料未查得", "permit": "—", "label": "截至2026-09-11 TFDA公開資料未查得可確認台灣藥證"}, "Imlunestrant Met": {"status": "公開資料未查得", "permit": "Imlunestrant：未查得；Abemaciclib：已有藥證", "label": "組合中Abemaciclib已取得藥證；Imlunestrant目前公開資料未查得"}, "Datopotamab Met HR+": {"status": "已取得", "permit": "衛部菌疫輸字第001302號", "label": "台灣核准Datroway用於無法切除或轉移性HR+/HER2−成人乳癌，且先前曾針對無法切除或轉移性疾病接受內分泌治療及化學治療；與本列核心情境一致。"}, "Dostarlimab Met": {"status": "已取得", "permit": "衛部菌疫輸字第001310號", "label": "藥證已取得；MSI-H/dMMR乳癌情境不等同於已確認的台灣乳癌仿單，需另核對"}, "Tucatinib 2L": {"status": "已取得", "permit": "衛部藥輸字第029081-82號", "label": "藥證已取得；HER2+乳癌線次與合併條件請依最新台灣仿單"}, "Neratinib Ext": {"status": "已取得", "permit": "衛部藥輸字第027901號", "label": "台灣仿單包含HER2陽性早期乳癌於trastuzumab輔助治療後之強化輔助治療"}, "Neratinib HER2 Met": {"status": "已取得", "permit": "衛部藥輸字第027901號", "label": "藥證已取得，但「HER2體細胞突變（非HER2過度表現）」NCCN情境不可直接視為台灣核准適應症"}, "Neratinib HER2 Met 2": {"status": "已取得", "permit": "衛部藥輸字第027901號", "label": "藥證已取得，但「HER2體細胞突變」NCCN情境需與台灣HER2陽性乳癌仿單分開判讀"}, "Ribociclib Adj": {"status": "已取得", "permit": "衛部藥輸字第027320號", "label": "成分／產品已有台灣藥證；早期輔助情境是否已納入最新台灣仿單需另核對"}, "Olaparib PALB2": {"status": "已取得", "permit": "衛部藥輸字第027445號", "label": "Olaparib已有台灣藥證；PALB2此NCCN精準治療情境不自動等同台灣核准適應症"}, "Pembro TMB-H": {"status": "已取得", "permit": "Pembrolizumab台灣藥證已取得", "label": "藥證已取得；TMB-H跨癌別／乳癌情境需依最新台灣仿單及生物標記條件核對"}, "Pembro MSI-H": {"status": "已取得", "permit": "Pembrolizumab台灣藥證已取得", "label": "藥證已取得；MSI-H/dMMR跨癌別／乳癌情境需依最新台灣仿單核對"}, "T-DXd Adj HER2+": {"status": "已取得", "permit": "Fam-trastuzumab deruxtecan-nxki台灣藥證已取得", "label": "成分／產品已有台灣藥證；本列早期輔助情境需依最新台灣仿單確認"}, "Selpercatinib RET": {"status": "已取得", "permit": "衛部藥輸字第028331-32號", "label": "藥證已取得；RET融合乳癌情境需依最新台灣仿單之實體腫瘤條件確認"}, "Repotrectinib NTRK": {"status": "已取得", "permit": "衛部藥輸字第028909號", "label": "藥證已取得；NTRK融合乳癌情境需依最新台灣仿單之實體腫瘤條件確認"}, "Larotrectinib NTRK": {"status": "已取得", "permit": "衛部藥輸字第027746-027748號", "label": "藥證已取得；依NTRK融合實體腫瘤仿單條件判讀"}, "Entrectinib NTRK": {"status": "已取得", "permit": "衛部藥輸字第027864/027865號", "label": "藥證已取得；依NTRK融合實體腫瘤仿單條件判讀"}, "Sacituzumab govitecan + Pembrolizumab — TNBC 第一線": {"status": "待查核", "permit": "—", "label": "新版情境與台灣仿單尚待核對"}, "Sacituzumab govitecan — TNBC 特定第一線": {"status": "待查核", "permit": "—", "label": "新版情境與台灣仿單尚待核對"}, "Datopotamab deruxtecan — TNBC 特定第一線": {"status": "待查核", "permit": "—", "label": "新版情境與台灣仿單尚待核對"}, "Vepdegestrant — ESR1 變異": {"status": "待查核", "permit": "—", "label": "新版情境與台灣仿單尚待核對"}, "Gedatolisib + Fulvestrant ± Palbociclib": {"status": "待查核", "permit": "—", "label": "新版情境與台灣仿單尚待核對"}, "Camizestrant + 原 CDK4/6 抑制劑": {"status": "待查核", "permit": "—", "label": "新版情境與台灣仿單尚待核對"}, "T-DXd 接續或前接 THP": {"status": "待查核", "permit": "—", "label": "新版情境與台灣仿單尚待核對"}, "T-DXd + Pertuzumab — 第一線": {"status": "待查核", "permit": "—", "label": "新版情境與台灣仿單尚待核對"}, "Tucatinib + Trastuzumab ± Fulvestrant": {"status": "待查核", "permit": "—", "label": "新版情境與台灣仿單尚待核對"}, "Giredestrant + 卵巢功能抑制／去勢": {"status": "待查核", "permit": "—", "label": "新版情境與台灣仿單尚待核對"}, "Giredestrant — 停經後輔助": {"status": "待查核", "permit": "—", "label": "新版情境與台灣仿單尚待核對"}, "Giredestrant + Everolimus": {"status": "待查核", "permit": "—", "label": "新版情境與台灣仿單尚待核對"}, "Tucatinib + Pertuzumab + Trastuzumab — 維持": {"status": "待查核", "permit": "—", "label": "新版情境與台灣仿單尚待核對"}, "Imlunestrant — ESR1 變異": {"status": "待查核", "permit": "—", "label": "新版情境與台灣仿單尚待核對"}, "Pertuzumab + Trastuzumab — 維持": {"status": "待查核", "permit": "—", "label": "新版情境與台灣仿單尚待核對"}, "AI ± Palbociclib + Trastuzumab ± Pertuzumab — 維持": {"status": "待查核", "permit": "—", "label": "新版情境與台灣仿單尚待核對"}};
+var TFDA_COMPONENT_AUDIT={"Anastrozole":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Estradiol":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Exemestane":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Fulvestrant":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Letrozole":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Megestrol acetate":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Tamoxifen":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Goserelin":{"status":"藥證註銷／供應警示","permit":"Zoladex 3.6 mg","note":"論文v4記載2026/10/7註銷，12/8仍有健保品項；據學會資訊12/31後停止申報，正式截止日待核。"},"Leuprolide":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Triptorelin":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Abemaciclib":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Palbociclib":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Ribociclib":{"status":"已取得","permit":"衛部藥輸字第027320號","note":"擊癌利（Kisqali）；藥證已取得，早期輔助情境仍須依最新台灣仿單確認"},"Alpelisib":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Capivasertib":{"status":"已取得","permit":"衛部藥輸字第028821、028820號","note":"泛抑癌（Truqap）；TFDA核准與fulvestrant併用治療HR+/HER2-且具PIK3CA/AKT1/PTEN變異之局部轉移性乳癌"},"Everolimus":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Inavolisib":{"status":"已取得","permit":"衛部藥輸字第028944-45號","note":"癌妥飛（Itovebi）；2025年TFDA新成分新藥公開資料已列核准"},"Elacestrant":{"status":"公開資料未查得","permit":"—","note":"截至2026-09-11，於TFDA公開未註銷藥證及新藥公開資料未查得可確認之台灣藥證；不推定為「審核中」"},"Imlunestrant":{"status":"已取得","permit":"衛部藥輸字第029131號","note":"盈乳樂200mg，2026/5/15發證；依論文v4及公開藥證轉載交叉核對。"},"Olaparib":{"status":"已取得","permit":"衛部藥輸字第027445號","note":"令癌莎（Lynparza）；藥證已取得；PALB2等特定NCCN情境須與台灣仿單分開判讀"},"Talazoparib":{"status":"已取得","permit":"衛部藥輸字第027801號","note":"達勝癌（Talzenna）"},"Lapatinib":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Margetuximab-cmkb":{"status":"公開資料未查得","permit":"—","note":"截至2026-09-11，於TFDA公開未註銷藥證及新藥公開資料未查得可確認之台灣藥證；不推定為「審核中」"},"Neratinib":{"status":"已取得","permit":"衛部藥輸字第027901號","note":"賀儷安（Nerlynx）；台灣仿單包含HER2陽性早期強化輔助及特定轉移性乳癌；HER2體細胞突變情境需另判讀"},"Pertuzumab":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Trastuzumab":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Tucatinib":{"status":"已取得","permit":"衛部藥輸字第029081-82號","note":"杜凱莎（Tukysa）；2026-04-29 TFDA新成分新藥公開資料已列核准"},"Ado-trastuzumab emtansine":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Datopotamab deruxtecan-dlnk":{"status":"已取得","permit":"衛部菌疫輸字第001302號","note":"達卓優（Datroway）100 mg；TFDA藥證已取得。台灣核准乳癌適應症為無法切除或轉移性HR+/HER2−成人乳癌，且先前曾針對無法切除或轉移性疾病接受內分泌治療及化學治療。"},"Fam-trastuzumab deruxtecan-nxki":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Sacituzumab govitecan":{"status":"已取得","permit":"衛部菌疫輸字第001206號","note":"拓達維（Trodelvy）；藥證已取得"},"Dostarlimab-gxly":{"status":"已取得","permit":"衛部菌疫輸字第001310號","note":"健沛利（Jemperli）；2026-04-29 TFDA新成分新藥公開資料已列核准；乳癌MSI-H/dMMR情境需另核對台灣仿單"},"Pembrolizumab":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Capecitabine":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Carboplatin":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Cisplatin":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Cyclophosphamide":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Docetaxel":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Doxorubicin":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Epirubicin":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Eribulin":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Fluorouracil":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Gemcitabine":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Ixabepilone":{"status":"已取得","permit":"衛署藥輸字第025053號","note":"易莎平（Ixempra）；台灣藥證適應症含與capecitabine併用之特定轉移性／局部轉移性乳癌"},"Methotrexate":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Paclitaxel":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Vinorelbine":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Entrectinib":{"status":"已取得","permit":"衛部藥輸字第027864/027865號","note":"羅思克（Rozlytrek）；藥證已取得，NTRK乳癌使用仍依腫瘤泛癌別仿單條件判讀"},"Erdafitinib":{"status":"已取得","permit":"TFDA NCE：Balversa film-coated tablets","note":"Balversa已列TFDA新成分新藥核准審查公開資料；乳癌並非因此自動成為台灣核准適應症"},"Larotrectinib":{"status":"已取得","permit":"衛部藥輸字第027746-027748號","note":"維泰凱（Vitrakvi）；NTRK融合實體腫瘤條件依最新台灣仿單"},"Repotrectinib":{"status":"已取得","permit":"衛部藥輸字第028909號","note":"歐格樂（Augtyro）；2025-12-15 TFDA新成分新藥公開資料已列核准；NTRK乳癌情境依最新台灣仿單"},"Selpercatinib":{"status":"已取得","permit":"衛部藥輸字第028331-32號","note":"銳癌寧（RETSEVMO）；藥證已取得；RET融合乳癌情境需依最新台灣仿單確認"},"Denosumab":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Pamidronate":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Zoledronic acid":{"status":"已取得","permit":"台灣已有核准藥品品項","note":"成分／產品層級已取得台灣藥證；本儀表板不以此自動推定所有 NCCN 乳癌情境皆屬台灣核准適應症"},"Giredestrant":{"status":"待查","permit":"—","note":"新增成分，尚未獨立核對TFDA現行藥證。"},"Vepdegestrant":{"status":"待查","permit":"—","note":"新增成分，尚未獨立核對TFDA現行藥證。"},"Camizestrant":{"status":"待查","permit":"—","note":"新增成分，尚未獨立核對TFDA現行藥證。"},"Gedatolisib":{"status":"待查","permit":"—","note":"新增成分，尚未獨立核對TFDA現行藥證。"}};
+var TFDA_SCENARIO_AUDIT={"Inavolisib 1L":{"status":"已取得","permit":"衛部藥輸字第028944-45號","label":"藥證已取得；三聯方案適用條件請依最新台灣仿單確認"},"Capivasertib Met":{"status":"已取得","permit":"衛部藥輸字第028821、028820號","label":"台灣核准適應症與本列HR+/HER2-、PIK3CA/AKT1/PTEN變異晚期／轉移情境相符"},"Elacestrant Met":{"status":"公開資料未查得","permit":"—","label":"截至2026-09-11 TFDA公開資料未查得可確認台灣藥證"},"Imlunestrant Met":{"status":"已取得","permit":"衛部藥輸字第029131號；Abemaciclib已有藥證","label":"Imlunestrant單藥2026/5/15核准；本合併情境非自動等同核准仿單。"},"Datopotamab Met HR+":{"status":"已取得","permit":"衛部菌疫輸字第001302號","label":"台灣核准Datroway用於無法切除或轉移性HR+/HER2−成人乳癌，且先前曾針對無法切除或轉移性疾病接受內分泌治療及化學治療；與本列核心情境一致。"},"Dostarlimab Met":{"status":"已取得","permit":"衛部菌疫輸字第001310號","label":"藥證已取得；MSI-H/dMMR乳癌情境不等同於已確認的台灣乳癌仿單，需另核對"},"Tucatinib 2L":{"status":"已取得","permit":"衛部藥輸字第029081-82號","label":"藥證已取得；HER2+乳癌線次與合併條件請依最新台灣仿單"},"Neratinib Ext":{"status":"已取得","permit":"衛部藥輸字第027901號","label":"台灣仿單包含HER2陽性早期乳癌於trastuzumab輔助治療後之強化輔助治療"},"Neratinib HER2 Met":{"status":"已取得","permit":"衛部藥輸字第027901號","label":"藥證已取得，但「HER2體細胞突變（非HER2過度表現）」NCCN情境不可直接視為台灣核准適應症"},"Neratinib HER2 Met 2":{"status":"已取得","permit":"衛部藥輸字第027901號","label":"藥證已取得，但「HER2體細胞突變」NCCN情境需與台灣HER2陽性乳癌仿單分開判讀"},"Ribociclib Adj":{"status":"已取得","permit":"衛部藥輸字第027320號","label":"成分／產品已有台灣藥證；早期輔助情境是否已納入最新台灣仿單需另核對"},"Olaparib PALB2":{"status":"已取得","permit":"衛部藥輸字第027445號","label":"Olaparib已有台灣藥證；PALB2此NCCN精準治療情境不自動等同台灣核准適應症"},"Pembro TMB-H":{"status":"已取得","permit":"Pembrolizumab台灣藥證已取得","label":"藥證已取得；TMB-H跨癌別／乳癌情境需依最新台灣仿單及生物標記條件核對"},"Pembro MSI-H":{"status":"已取得","permit":"Pembrolizumab台灣藥證已取得","label":"藥證已取得；MSI-H/dMMR跨癌別／乳癌情境需依最新台灣仿單核對"},"T-DXd Adj HER2+":{"status":"已取得","permit":"Fam-trastuzumab deruxtecan-nxki台灣藥證已取得","label":"成分／產品已有台灣藥證；本列早期輔助情境需依最新台灣仿單確認"},"Selpercatinib RET":{"status":"已取得","permit":"衛部藥輸字第028331-32號","label":"藥證已取得；RET融合乳癌情境需依最新台灣仿單之實體腫瘤條件確認"},"Repotrectinib NTRK":{"status":"已取得","permit":"衛部藥輸字第028909號","label":"藥證已取得；NTRK融合乳癌情境需依最新台灣仿單之實體腫瘤條件確認"},"Larotrectinib NTRK":{"status":"已取得","permit":"衛部藥輸字第027746-027748號","label":"藥證已取得；依NTRK融合實體腫瘤仿單條件判讀"},"Entrectinib NTRK":{"status":"已取得","permit":"衛部藥輸字第027864/027865號","label":"藥證已取得；依NTRK融合實體腫瘤仿單條件判讀"},"Sacituzumab govitecan + Pembrolizumab — TNBC 第一線":{"status":"待查核","permit":"—","label":"新版情境與台灣仿單尚待核對"},"Sacituzumab govitecan — TNBC 特定第一線":{"status":"待查核","permit":"—","label":"新版情境與台灣仿單尚待核對"},"Datopotamab deruxtecan — TNBC 特定第一線":{"status":"待查核","permit":"—","label":"新版情境與台灣仿單尚待核對"},"Vepdegestrant — ESR1 變異":{"status":"待查核","permit":"—","label":"新版情境與台灣仿單尚待核對"},"Gedatolisib + Fulvestrant ± Palbociclib":{"status":"待查核","permit":"—","label":"新版情境與台灣仿單尚待核對"},"Camizestrant + 原 CDK4/6 抑制劑":{"status":"待查核","permit":"—","label":"新版情境與台灣仿單尚待核對"},"T-DXd 接續或前接 THP":{"status":"待查核","permit":"—","label":"新版情境與台灣仿單尚待核對"},"T-DXd + Pertuzumab — 第一線":{"status":"待查核","permit":"—","label":"新版情境與台灣仿單尚待核對"},"Tucatinib + Trastuzumab ± Fulvestrant":{"status":"待查核","permit":"—","label":"新版情境與台灣仿單尚待核對"},"Giredestrant + 卵巢功能抑制／去勢":{"status":"待查核","permit":"—","label":"新版情境與台灣仿單尚待核對"},"Giredestrant — 停經後輔助":{"status":"待查核","permit":"—","label":"新版情境與台灣仿單尚待核對"},"Giredestrant + Everolimus":{"status":"待查核","permit":"—","label":"新版情境與台灣仿單尚待核對"},"Tucatinib + Pertuzumab + Trastuzumab — 維持":{"status":"待查核","permit":"—","label":"新版情境與台灣仿單尚待核對"},"Imlunestrant — ESR1 變異":{"status":"已取得","permit":"衛部藥輸字第029131號","label":"2026/5/15核准之ESR1突變ER+/HER2−、至少一線內分泌治療後進展之局部晚期或轉移性乳癌。"},"Pertuzumab + Trastuzumab — 維持":{"status":"待查核","permit":"—","label":"新版情境與台灣仿單尚待核對"},"AI ± Palbociclib + Trastuzumab ± Pertuzumab — 維持":{"status":"待查核","permit":"—","label":"新版情境與台灣仿單尚待核對"}};
 
 function inferTfdaAudit(d){
   if(TFDA_SCENARIO_AUDIT[d.en]) return TFDA_SCENARIO_AUDIT[d.en];
@@ -8827,23 +8822,16 @@ function initReaderFontSize(){
   try{saved=localStorage.getItem('breastCancerDashboardFontSize')||'medium';}catch(e){}
   setReaderFontSize(saved,true);
 }
-initReaderFontSize();
-initPageDisclosures();
+try{initReaderFontSize();}catch(e){console.error(e);}try{initPageDisclosures();}catch(e){console.error(e);}
 // V70: protected initPageDisclosures() 保持不變；初始化完成後僅校正其複製卡片中的現行情境總數顯示。
 (function fixV70ClonedScenarioTotal(){
   document.querySelectorAll('.guidelines-denominator-card .scenario-kpi-value-row span:first-child').forEach(function(el){
     if(String(el.textContent||'').trim()==='70')el.textContent=String(D.length);
   });
 })();
-initIngredientDashboard();
-initDashboardTabs();
+// Independent boot tasks: one panel failure must not prevent other panels.
+[initIngredientDashboard,initDashboardTabs,validateDataset,applyComponentTfdaAudit,initGlobalStats,updateModeUI,renderTable].forEach(function(fn){try{fn();}catch(e){console.error(fn.name,e);}});
 
-// Init flow
-validateDataset();
-applyComponentTfdaAudit();
-initGlobalStats();
-updateModeUI();
-renderTable();
 (function bootCharts(tries){
   if(window.Chart){try{initCharts();updateModeUI();updateChartFontScale(document.documentElement.getAttribute("data-reader-size")||"medium");}catch(err){console.error("Chart initialization failed:",err);}return;}
   if(tries>0){setTimeout(function(){bootCharts(tries-1);},150);return;}
